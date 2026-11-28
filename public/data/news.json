@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:12:26.221Z",
-  "expiresAt": "2026-11-28T19:12:26.221Z",
+  "generatedAt": "2026-11-28T21:47:13.045Z",
+  "expiresAt": "2026-11-29T03:47:13.045Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,559 +32,594 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
-      "title": "阿富汗东部一学校附近发生爆炸致10死110伤",
-      "category": "综合",
-      "summary": "中新社北京11月28日电 喀布尔消息：当地时间28日，阿富汗东部库纳尔省一所中学附近发生爆炸，造成至少10人死亡、110余人受伤。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
-      "publishedAt": "2026-11-28T13:02:38.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739412.shtml",
-      "title": "（走进中国乡村）湖南千年宁乡栀子“链”出富民产业",
-      "category": "综合",
-      "summary": "中新社长沙11月28日电 题：湖南千年宁乡栀子“链”出富民产业",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739412.shtml",
-      "publishedAt": "2026-11-28T13:01:40.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-28/10739404.shtml",
-      "title": "短道速滑世界巡回赛上海站：中国队获得女子3000米接力赛铜牌",
-      "category": "综合",
-      "summary": "11月28日，2026—2027赛季国际滑联短道速滑世界巡回赛上海站女子3000米接力决赛打响。由公俐、王欣然、张珈宁、张延组成的中国队迎战各路劲旅，最终以4分09秒015收获铜牌。图为中国队队员赛后欢呼胜利。中新社记者 汤彦俊 摄 11月28日，2026—2027赛季国际滑联短道速滑世界巡回赛上海站女子3000米接力决赛打响。由公俐、王欣然、张珈宁、张延组",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739404.shtml",
-      "publishedAt": "2026-11-28T13:01:04.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/11-28/10739417.shtml",
-      "title": "【好评中国】中安时评 | 服务贸易乘风起，擦亮中国新名片",
-      "category": "综合",
-      "summary": "当越来越多看得见、摸得着的优质服务走向世界，“中国服务”才能慢慢沉淀成色、擦亮招牌。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/11-28/10739417.shtml",
-      "publishedAt": "2026-11-28T13:00:36.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-28/10739392.shtml",
-      "title": "四川成都：“珠玑玉佩的时光叙事”特展吸引参观者",
-      "category": "综合",
-      "summary": "11月28日，四川成都，参观者拍摄战国时期的配饰。 中新社记者 王磊 摄 11月28日，四川成都，参观者拍摄西汉时期的嵌玛瑙、绿松石青铜扣饰。 中新社记者 王磊 摄 11月28日，四川成都，参观者观看展出的清代珠玉珍品。 中新社记者 王磊 摄 11月28日，四川成都，参观者观看展出的北京奥运会金牌。 中新社记者 王磊 摄 11月28日，四川成都，参观者拍摄展",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739392.shtml",
-      "publishedAt": "2026-11-28T13:00:32.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739413.shtml",
-      "title": "创意视频 | 一地三区，河北亮底牌啦",
-      "category": "综合",
-      "summary": "视频：创意视频 | 一地三区，河北亮底牌啦来源：冀云",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739413.shtml",
-      "publishedAt": "2026-11-28T12:58:30.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739407.shtml",
-      "title": "“千年瓷都”上演匹克球对决 百余选手挥拍竞逐促体旅相融",
-      "category": "综合",
-      "summary": "中新网陕西铜川11月28日电 (记者 张一辰)2026“李宁杯”匹克球巡回赛铜川站28日在铜川市全民健身馆开赛。来自广东、浙江、河南、山西、陕西等地近150名参赛选手齐聚于此，同台竞技，以球会友，感受匹克球运动的独特魅力。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739407.shtml",
-      "publishedAt": "2026-11-28T12:58:08.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/11-28/10739406.shtml",
-      "title": "走进浙江社院：为山区海岛县点亮“共富直播间”",
-      "category": "综合",
-      "summary": "中新网杭州11月28日电 (钱晨菲)一束灯光亮起，镜头对准主播席，提词屏上的文字逐行滚动……11月27日，在一家MCN机构的直播间里，一堂直播电商实操课正在上演，38位学员来自浙江21个山区海岛县。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/11-28/10739406.shtml",
-      "publishedAt": "2026-11-28T12:57:06.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739411.shtml",
-      "title": "何以“文商旅”？",
-      "category": "综合",
-      "summary": "一趟旅行，有多少种打开方式？",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739411.shtml",
-      "publishedAt": "2026-11-28T12:55:40.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739405.shtml",
-      "title": "2026南迦巴瓦文化艺术交流月“幸福舞台·活力林芝”村 T·乡村服饰风情秀专场举行",
-      "category": "综合",
-      "summary": "中新网拉萨11月28日电 (李林)27日，“幸福舞台·活力林芝”百姓大舞台城市文化活动之“村 T·乡村服饰风情秀”专场在西藏林芝市工布公园民族团结广场举行。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739405.shtml",
-      "publishedAt": "2026-11-28T12:53:36.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-28/10739375.shtml",
-      "title": "2026世界湾区帆船赛在深圳鸣笛启航",
-      "category": "综合",
-      "summary": "图为青少年OP帆船赛参赛选手比赛中。中新社记者 陈楚红 摄 图为开幕式。中新社记者 陈楚红 摄 图为青少年OP帆船赛参赛选手比赛中。中新社记者 陈楚红 摄 图为青少年OP帆船赛参赛选手比赛中。中新社记者 陈楚红 摄 图为青少年OP帆船赛参赛选手比赛中。中新社记者 陈楚红 摄 图为青少年OP帆船赛参赛选手比赛中。中新社记者 陈楚红 摄",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739375.shtml",
-      "publishedAt": "2026-11-28T12:52:42.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739410.shtml",
-      "title": "文明探源新进展！专家解码“何以岭南”｜文化中国行",
-      "category": "综合",
-      "summary": "视频：文明探源新进展！专家解码“何以岭南”｜文化中国行来源：南方+",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739410.shtml",
-      "publishedAt": "2026-11-28T12:52:40.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/11-28/10739403.shtml",
-      "title": "作家刘震云：文学的底色一定是哲学",
-      "category": "综合",
-      "summary": "中新网广州11月28日电 (记者 孙秋霞)花地文学榜2026年度盛典28日在广州荔湾举行，茅盾文学奖得主刘震云分享了自己对文学与哲学关系的思考。他直言，文学的底色一定是哲学，但文学又绝对不是哲学，“哲学停止的地方，文学出现了”。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739403.shtml",
-      "publishedAt": "2026-11-28T12:52:36.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-28/10739373.shtml",
-      "title": "陈鲁豫新书《岩中花述·当后来发生》全国首发活动在渝举行",
-      "category": "综合",
-      "summary": "图为陈鲁豫（中）与特邀嘉宾段睿（右）、主持人张之琪（左）同台展开对谈。 谭超平 摄 图为对谈围绕活动主题“不只一种前方，不止一种后来”展开。 谭超平 摄 图为分享环节中陈鲁豫倾听读者提问。 谭超平 摄 图为现场读者与台上嘉宾互动交流。 谭超平 摄 图为签售环节陈鲁豫为读者签名新书。 谭超平 摄 图为对谈结束后嘉宾与现场读者合影留念。 谭超平 摄",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739373.shtml",
-      "publishedAt": "2026-11-28T12:51:40.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739400.shtml",
-      "title": "以赛促学 2026年哈尔滨市学生科技作品展示大赛开赛",
-      "category": "综合",
-      "summary": "中新网哈尔滨11月28日电 (记者 韩雪)11月28日，2026年哈尔滨市学生科技作品展示大赛暨科学教育“做中学”实践活动市级现场比赛在哈尔滨市松南学校举行。本次比赛以“科技创新点亮未来”为主题，集中展示全市中小学科学教育“做中学”领航行动的阶段性成果。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739400.shtml",
-      "publishedAt": "2026-11-28T12:49:03.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739399.shtml",
-      "title": "第七届“用英语讲中国故事大会”在北京启动 架起文明互鉴之桥",
-      "category": "综合",
-      "summary": "中新网北京11月28日电 (记者 陈杭)第七届“用英语讲中国故事大会”27日在清华大学启幕。本届大会设置大学组、来华留学生组、海外组三大组别，广邀全球青年学子，以语言为纽带、以故事为载体，鼓励青年讲述他们心中的中国故事，以青春力量推动中外青少年民心相通、深化世界文明交流互鉴。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739399.shtml",
-      "publishedAt": "2026-11-28T12:48:57.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/11-28/10739408.shtml",
-      "title": "流感疫苗接种前后有哪些注意事项",
-      "category": "综合",
-      "summary": "视频：流感疫苗接种前后有哪些注意事项来源：新华网",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/jk/2026/11-28/10739408.shtml",
-      "publishedAt": "2026-11-28T12:48:49.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739396.shtml",
-      "title": "田间直播AI带货 北京市政协助力“村播”",
-      "category": "综合",
-      "summary": "中新网北京11月28日电 (记者 程小路)“欢迎各位来大美房山，从登山步道上山看日出，尝尝香甜的柿子，喝一杯柿子咖啡……”北京康蔬源种植专业合作社的一处蔬菜大棚里，田间溯源直播为农产品和乡村美景“带货”。几公里外，石楼镇新农人电商直播基地同时进行数场不同品类的直播，展示房山非遗美食“苏造酱”及各种特色产品。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739396.shtml",
-      "publishedAt": "2026-11-28T12:47:09.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-28/10739397.shtml",
-      "title": "慈善板网球友谊赛在港举行 善款用于资助特殊学童与基层家庭",
-      "category": "综合",
-      "summary": "中新网香港11月28日电 由香港马湾公园“挪亚方舟”与非营利机构“Rainbow Foundation”合办的“2026慈善板网球友谊赛×亲子同乐日”28日在香港举行。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739397.shtml",
-      "publishedAt": "2026-11-28T12:46:17.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-28/10739372.shtml",
-      "title": "重庆：300多年古银杏树渐染金黄 景致宜人",
-      "category": "综合",
-      "summary": "11月28日，在重庆两江新区陈家大院（又名“举人楼”）外，一株树龄300多年的古银杏树逐渐染黄，金色枝叶与古建筑相映成趣，呈现出初冬时节的独特景致，吸引市民前来赏景游玩。中新社记者 何蓬磊 摄 11月28日，在重庆两江新区陈家大院（又名“举人楼”）外，一株树龄300多年的古银杏树逐渐染黄，金色枝叶与古建筑相映成趣，呈现出初冬时节的独特景致，吸引市民前来赏景游",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739372.shtml",
-      "publishedAt": "2026-11-28T12:44:51.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml",
-      "title": "第五届赣南脐橙国际博览会签订脐橙销售合同11.48万吨",
-      "category": "综合",
-      "summary": "中新网江西寻乌11月28日电 (记者 刘力鑫)28日，第五届赣南脐橙国际博览会(以下简称“博览会”)在江西赣州寻乌县开幕，28家果品销售企业现场签订脐橙销售合同11.48万吨，其中国外销售合约3000吨。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml",
-      "publishedAt": "2026-11-28T12:44:29.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739393.shtml",
-      "title": "专家学者湖北枝江共探乡村阅读提质新路径",
-      "category": "综合",
-      "summary": "中新网宜昌11月28日电 (董晓斌 胡波 黄路遥)2026年度“书香中国万里行·枝江站”主题活动28日举行，来自全国的专家学者、作家及基层阅读推广人等相聚湖北枝江岛上书店，共探乡村阅读提质新路径。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739393.shtml",
-      "publishedAt": "2026-11-28T12:42:23.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/11-28/10739391.shtml",
-      "title": "红气球挑战赛在京举行 400余名大学生和志愿者“快乐学急救”",
-      "category": "综合",
-      "summary": "中新网北京11月28日电 (张素 侯力新)红气球校园挑战赛暨世界艾滋病日科普宣传活动28日在北京举行，在京21所高校的400余名大学生和志愿者参加。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/jk/2026/11-28/10739391.shtml",
-      "publishedAt": "2026-11-28T12:40:59.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739390.shtml",
-      "title": "一天走过八千年：海外留学生在河南漯河开启“文化闯关”",
-      "category": "综合",
-      "summary": "中新网漯河11月28日电 (经晓佳)11月27日，两位巴基斯坦籍留学生艾杰和王丽跟随“何以中国·探寻中华文明地标”网络主题宣传活动采访团走进河南漯河，先后探访许慎文化园、小商桥和贾湖遗址博物馆，在沉浸式体验中开启了一场别致的“文化闯关”。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739390.shtml",
-      "publishedAt": "2026-11-28T12:40:53.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739388.shtml",
-      "title": "近500名全国骑行爱好者“骑”聚广州增城",
-      "category": "综合",
-      "summary": "中新网广州11月28日电 (记者 张璐)“中国体育彩票”2026环粤港澳大湾区城市自行车挑战赛(广州·增城站)(简称“赛事”)28日在广州市增城区白水寨风景名胜区白水仙瀑景区举行，吸引了全国各地近500名骑行爱好者参加。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739388.shtml",
-      "publishedAt": "2026-11-28T12:38:21.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739386.shtml",
-      "title": "咖啡香里藏善意 重庆一社区招募“微光合伙人”探索公益新模式",
-      "category": "综合",
-      "summary": "中新网重庆11月28日电 (记者 钟旖)28日，位于重庆市南岸区海棠溪街道四公里社区的“微光院子”里飘出阵阵咖啡香——该社区首个“微光合伙人”项目“微光咖啡”正式开门迎客。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739386.shtml",
-      "publishedAt": "2026-11-28T12:38:15.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/aseaninfo/2026/11-28/10739385.shtml",
-      "title": "中国—东盟共促体质健康 让居民在家门口科学运动",
-      "category": "综合",
-      "summary": "中新网重庆11月28日电 (殷缘)28日，第四届中国—东盟国民体质与健康促进国际学术会议在重庆开幕。开幕式上，国家体育总局体育科学研究所分别与柬埔寨教育、青年和体育部以及重庆市体育局签署体育科技合作协议，聚力推动国民体质与健康事业高质量发展。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-28/10739385.shtml",
-      "publishedAt": "2026-11-28T12:36:23.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-28/10739389.shtml",
-      "title": "三个维度透视前10个月规上工业利润走势",
-      "category": "综合",
-      "summary": "国家统计局11月27日发布数据显示，1至10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1至9月份加快0.5个百分点，今年以来继续保持两位数增长。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739389.shtml",
-      "publishedAt": "2026-11-28T12:34:29.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/11-28/10739387.shtml",
-      "title": "第29届日中卡拉OK大赛在东京落幕",
-      "category": "综合",
-      "summary": "中新网东京11月28日电 (记者 朱晨曦)第29届日中卡拉OK大赛26日晚在东京落幕，31名中日选手参加比赛，其中年龄最大的选手76岁，最小的7岁。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/hr/2026/11-28/10739387.shtml",
-      "publishedAt": "2026-11-28T12:34:25.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-28/10739384.shtml",
-      "title": "宁夏同心农特产品“走出去”系列活动收官 累计意向签约2.7亿元",
-      "category": "综合",
-      "summary": "中新网银川11月28日电 (记者 于晶)11月28日，记者从宁夏同心县获悉，以“丝路相通·同心同行”为主题的宁夏同心旱塬牛肉品牌推介暨农特产品展销会，已于11月24日至28日先后在云南昆明、四川成都举办。至此，同心县2026年农特产品“走出去”系列活动落下帷幕，同心县累计达成意向采购项目87个，意向签约金额2.7亿元。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739384.shtml",
-      "publishedAt": "2026-11-28T12:33:27.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad#1",
-      "title": "台灣「九合一」選舉BBC視像直播",
+      "title": "台灣「九合一」選舉BBC視像直播：蔣萬安台北連任 藍綠六都市長平分秋色",
       "category": "国际",
-      "summary": "BBC中文在台灣「九合一」選舉投票結束後進行視像直播，除了專家分析選舉結果，亦會在投票站和競選總部進行現場報道。",
+      "summary": "台灣2026年「九合一」地方選舉與核電政策公投案投票結束，BBC中文邀請專家學者點評，並連線選後集會現場，與你緊貼開票過程。",
       "source": "BBC 中文",
       "sourceId": "bbc-zh",
       "url": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T09:20:11.000Z",
+      "publishedAt": "2026-11-28T20:44:05.000Z",
       "tags": [
         "国际",
         "商业",
         "科技",
         "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad#4",
+      "title": "台灣「九合一」地方選舉順利落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+      "category": "国际",
+      "summary": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T18:21:05.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
+      "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+      "category": "综合",
+      "summary": "中新网北京11月29日电(记者 李京统)中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
+      "publishedAt": "2026-11-28T16:29:54.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+      "title": "美方被曝正施压以色列落实加沙停火协议",
+      "category": "综合",
+      "summary": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+      "publishedAt": "2026-11-28T16:28:16.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
+      "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
+      "category": "综合",
+      "summary": "当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
+      "publishedAt": "2026-11-28T15:58:22.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
+      "title": "中国队晋级2027年世界棒球12强赛正赛",
+      "category": "综合",
+      "summary": "中新社中山11月28日电 (记者 张璐)2027年世界棒球12强赛资格赛(中山赛区)(简称“中山资格赛”)28日在广东中山国际棒垒球中心收官。中国队以1:4不敌尼加拉瓜队，以中山资格赛第二名的成绩晋级2027年世界棒球12强赛正赛。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
+      "publishedAt": "2026-11-28T15:47:03.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
+      "title": "水利部：强化防范应对极端性水旱灾害",
+      "category": "综合",
+      "summary": "记者从水利部了解到，受超强厄尔尼诺影响，当前和今后一个时期，水旱灾害防御面临的气候条件将极为不利。目前，黄河上游内蒙古河段已出现首凌，预计12月上中旬出现首封，都较常年同期偏晚。气温波动变化更容易形成冰塞、冰坝，增加黄河凌汛风险。初步研判，长江流域、太湖流域、松花江流域也存在发生流域性洪水的风险，其他流域也会发生不同程度的洪水。水利部动态滚动研判，强化对极端",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
+      "publishedAt": "2026-11-28T14:34:43.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-28/10739451.shtml",
+      "title": "香港举行2026年度勋衔颁授典礼 3人获颁大紫荆勋章",
+      "category": "综合",
+      "summary": "中新社香港11月28日电 香港特区2026年度勋衔颁授典礼28日起一连两日在香港礼宾府宴会厅举行。香港特区行政长官李家超在首日为出席典礼的302名受勋人士颁授勋衔及奖状。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739451.shtml",
+      "publishedAt": "2026-11-28T14:17:40.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739452.shtml",
+      "title": "国际乒联成都混团世界杯签表出炉",
+      "category": "综合",
+      "summary": "中新社成都11月28日电 (王利文)2026年成都国际乒联混合团体世界杯(成都混团世界杯)签表28日出炉：中国队、韩国队、法国队、中国香港队、印度队、巴西队、瑞典队、新加坡队、克罗地亚队、英国队同组；日本队、德国队、中国台北队、埃及队、罗马尼亚队、俄罗斯队、澳大利亚队、美国队、波兰队、斯洛伐克队同组。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739452.shtml",
+      "publishedAt": "2026-11-28T14:17:36.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739453.shtml",
+      "title": "2027澳网亚太区外卡赛收官 施晗斩获女单正赛外卡",
+      "category": "综合",
+      "summary": "中新社成都11月28日电 (王利文)2027澳大利亚网球公开赛亚太区外卡赛(下称“澳网亚太区外卡赛”)28日在四川国际网球中心落幕。头号种子、中国球员施晗夺得女单冠军，收获2027年澳大利亚网球公开赛女单正赛外卡，这也是她职业生涯首次获得大满贯正赛资格。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739453.shtml",
+      "publishedAt": "2026-11-28T14:17:14.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-28/10739454.shtml",
+      "title": "福州海丝文旅合作再拓新圈",
+      "category": "综合",
+      "summary": "中新社福州11月28日电 (记者 闫旭)2026年海上丝绸之路国际文化旅游节28日在福州开幕，来自45个国家和地区的国际机构代表、驻华使领馆官员、国际友城代表、旅行商、艺术团体等约520名嘉宾齐聚福州。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739454.shtml",
+      "publishedAt": "2026-11-28T14:17:08.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-28/10739450.shtml",
+      "title": "从“临居”到“邻居”：“旅居云南”有了新内涵",
+      "category": "综合",
+      "summary": "中新网昆明11月28日电 (记者 缪超 陈静)初冬的云南，暖阳洒满群山。正在昆明召开的云南省第十二次党代会，解锁了云岭大地团结和睦幸福新图景。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739450.shtml",
+      "publishedAt": "2026-11-28T14:05:56.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-28/10739449.shtml",
+      "title": "如何“树”立美丽云南新形象",
+      "category": "综合",
+      "summary": "中新网昆明11月28日电 (记者 陈静 缪超)“在善洲林场的日日夜夜，风吹树响，满目青翠，那就是‘绿色低碳的美丽云南’的具体模样。”云南省党代表、杨善洲干部学院副主任周波说。他18岁就跟着杨善洲上大亮山种树，一种就是20年。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739449.shtml",
+      "publishedAt": "2026-11-28T14:05:46.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
+      "title": "美国媒体人：中国电动汽车何以领跑全球？",
+      "category": "综合",
+      "summary": "从智能化配置、续航能力到自动化生产，中国新能源汽车产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动汽车工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
+      "publishedAt": "2026-11-28T14:01:09.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
+      "title": "日本长崎篡改“南京大屠杀”展陈表述引发不满",
+      "category": "综合",
+      "summary": "据日本方面消息，日本长崎市27日召开长崎原子弹爆炸资料馆运营审议会，公布了展陈解说文本方案，其中，竟然将有关南京大屠杀的解说文案改为所谓“杀害大量平民和俘虏的南京事件”。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
+      "publishedAt": "2026-11-28T13:57:05.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml",
+      "title": "俄罗斯堪察加半岛发生6.8级地震 震源深度200公里",
+      "category": "综合",
+      "summary": "中国地震台网正式测定：11月28日21时15分，在俄罗斯堪察加半岛(北纬53.75度，东经158.20度)发生6.8级地震，震源深度200公里。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml",
+      "publishedAt": "2026-11-28T13:46:27.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ydyl/2026/11-28/10739445.shtml",
+      "title": "深圳首趟集拼跨境电商海铁联运班列开行",
+      "category": "综合",
+      "summary": "中新网深圳11月28日电 (郭军 刘霁慧)一趟满载55个标准集装箱日用百货的集拼跨境电商班列27日从深圳平湖南铁路物流枢纽鸣笛驶出，经平盐铁路抵达盐田港装船，出口至美国、英国、加拿大和越南。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ydyl/2026/11-28/10739445.shtml",
+      "publishedAt": "2026-11-28T13:40:08.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-28/10739425.shtml",
+      "title": "中企承建圭亚那新麦肯锡-维斯马大桥通车",
+      "category": "综合",
+      "summary": "中新网圭亚那林登11月28日电 (张浩 周树林)由中国铁建承建的圭亚那林登新麦肯锡-维斯马大桥日前正式建成通车。圭亚那总统穆罕默德·阿里、中国驻圭亚那大使杨扬共同出席通车仪式。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739425.shtml",
+      "publishedAt": "2026-11-28T13:35:34.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-28/10739444.shtml",
+      "title": "内蒙古边关民警用坚守筑牢祖国北疆钢铁长城",
+      "category": "综合",
+      "summary": "中新网兴安盟11月28日电 题：内蒙古边关民警用坚守筑牢祖国北疆钢铁长城",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739444.shtml",
+      "publishedAt": "2026-11-28T13:35:14.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-28/10739443.shtml",
+      "title": "大湾区粤韵唱新声 让非遗“活”在当下",
+      "category": "综合",
+      "summary": "中新网广州11月28日电 (记者 孙秋霞)为深化穗港澳粤剧粤曲交流，推动岭南粤剧非遗活态传承，2026年“岭南粤剧周”系列活动之广福台惠民展演精品节目汇演于28日在广州粤剧艺术博物馆举行。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739443.shtml",
+      "publishedAt": "2026-11-28T13:30:36.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/aseaninfo/2026/11-28/10739442.shtml",
+      "title": "2026年中国—东盟城市网球赛在广西南宁开赛",
+      "category": "综合",
+      "summary": "中新网南宁11月28日电(记者 黄艳梅)2026年中国—东盟城市网球赛28日在广西南宁开赛。来自中国、泰国、越南、文莱等国家的网球选手同场竞技、以球会友。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-28/10739442.shtml",
+      "publishedAt": "2026-11-28T13:30:30.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml",
+      "title": "高交会观察：AI技术成果迭代升级 加速场景落地",
+      "category": "综合",
+      "summary": "中新网深圳11月28日电 (记者 程景伟 索有为)第二十八届中国国际高新技术成果交易会28日在深圳闭幕。记者从本届高交会采访发现，AI技术成果持续迭代升级，从概念演示走向工业制造、民生服务、低空出行等真实场景，也吸引海内外客商到场对接合作。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml",
+      "publishedAt": "2026-11-28T13:28:08.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-28/10739427.shtml",
+      "title": "南岳衡山初冬景如画 色彩斑斓引客来",
+      "category": "综合",
+      "summary": "初冬时节，湖南省衡阳市南岳衡山风景区的银杏、水杉、香樟、松树等树木呈现出不同色彩，漫山色彩斑斓，吸引不少游客前来观赏游玩。图为游客在银杏树下游玩。 周翔宇 摄 初冬时节，湖南省衡阳市南岳衡山风景区的银杏、水杉、香樟、松树等树木呈现出不同色彩，漫山色彩斑斓，吸引不少游客前来观赏游玩。 周翔宇 摄 初冬时节，湖南省衡阳市南岳衡山风景区的银杏、水杉、香樟、松树等树",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739427.shtml",
+      "publishedAt": "2026-11-28T13:27:22.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739437.shtml",
+      "title": "双奥文化进校园活动走进北京科技大学",
+      "category": "综合",
+      "summary": "中新网北京11月28日电 (记者 吕少威 董泽宇)由北京奥运城市发展促进会、北京科技大学联合主办的“双奥文化进校园暨北京科技大学奥运名人堂”主题活动28日在北京科技大学体育馆举办。本次活动以“奥运遗产 传承永续”为主题，持续推动双奥文化浸润校园、滋养青年成长，来自北京市大中小学的500余名学生代表现场参与活动。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739437.shtml",
+      "publishedAt": "2026-11-28T13:27:08.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/11-28/10739438.shtml",
+      "title": "“2026中国-巴西文明交流互鉴论坛”在巴西累西腓市举行",
+      "category": "综合",
+      "summary": "中新网巴西累西腓11月28日电 “2026中国—巴西文明交流互鉴论坛”日前在巴西累西腓市成功举行。中国外文局副局长于运全、巴西驻中国大使高望视频致辞。中国驻累西腓总领事石琦、巴西科技创新部部长特别代表乔治·布拉加出席论坛并致辞，中国外文局美洲传播中心主任辛峰、累西腓市政府机构关系秘书劳尔·亨利分别代表主办单位致辞。江苏省广播电视总台副台长任桐、北京师范大学艺",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/hr/2026/11-28/10739438.shtml",
+      "publishedAt": "2026-11-28T13:26:26.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-28/10739435.shtml",
+      "title": "黑龙江齐齐哈尔：老工业基地转型 “数字鹤城”启新程",
+      "category": "综合",
+      "summary": "中新网齐齐哈尔11月28日电 (记者 田德雨)11月27日，由黑龙江省委宣传部、省数据局组织的“给力！新引擎”数字经济篇主题采访活动走进齐齐哈尔市。作为老工业基地和绿色食品基地，齐齐哈尔锚定“数字鹤城”建设，坚持场景牵引、应用优先，统筹数字产业化、产业数字化，以数字经济激活振兴新引擎。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739435.shtml",
+      "publishedAt": "2026-11-28T13:25:03.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-28/10739441.shtml",
+      "title": "西藏自治区第十一次党代会在拉萨开幕",
+      "category": "综合",
+      "summary": "图为大会现场。中新社记者 贡嘎来松 摄 图为大会现场。中新社记者 贡嘎来松 摄 图为大会现场。中新社记者 贡嘎来松 摄 图为大会现场。中新社记者 贡嘎来松 摄 图为大会现场。中新社记者 贡嘎来松 摄",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/tp/2026/11-28/10739441.shtml",
+      "publishedAt": "2026-11-28T13:24:37.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-28/10739436.shtml",
+      "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
+      "category": "综合",
+      "summary": "中新网天津11月28日电 (记者 周昕)第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739436.shtml",
+      "publishedAt": "2026-11-28T13:23:49.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-28/10739439.shtml",
+      "title": "“蓝湾十年”国家级典型案例出炉 湾区央企打造生态修复样本",
+      "category": "综合",
+      "summary": "中新网广州11月28日电 (郭军 肖开)今年是我国蓝色海湾建设行动实施十周年。记者28日从中交广州航道局有限公司(下简称“广航局”)了解到，自然资源部本月公布2026年全国13个海洋生态保护修复典型案例，广航局设计并承建的福建漳州东山湾海洋生态保护修复项目成功入选。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739439.shtml",
+      "publishedAt": "2026-11-28T13:22:31.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/11-28/10739434.shtml",
+      "title": "锦旗为卷，侨心为家：中山侨联把“家”建在离乡愁最近的地方",
+      "category": "综合",
+      "summary": "中新网中山11月28日电 题：锦旗为卷，侨心为家：中山侨联把“家”建在离乡愁最近的地方",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/hr/2026/11-28/10739434.shtml",
+      "publishedAt": "2026-11-28T13:22:03.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-28/10739431.shtml",
+      "title": "2026年海南自贸港世界动力艇大赛暨中国摩托艇超级联赛开幕",
+      "category": "综合",
+      "summary": "中新网三亚11月28日电 (刘嘉鹏)2026年海南自贸港世界动力艇大赛暨中国摩托艇超级联赛(简称“海南动力艇大赛”)28日在三亚市三亚湾开幕。来自国内外24支队伍、101名选手齐聚南海之滨，在碧海蓝天间展开速度与技巧的较量。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739431.shtml",
+      "publishedAt": "2026-11-28T13:20:41.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-28/10739433.shtml",
+      "title": "助力海洋文化产业培育 第三届新时代海洋文化建设论坛举行",
+      "category": "综合",
+      "summary": "中新网天津11月28日电 第三届新时代海洋文化建设论坛日前在天津举行。论坛以“赋能海洋强国 传承蓝色文明”为主题，聚焦海洋强国建设中的文化命题，围绕海洋文化的传承创新、价值挖掘与传播推广开展研讨交流。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739433.shtml",
+      "publishedAt": "2026-11-28T13:20:25.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143275",
+      "title": "【子午播报】2026年11月28日",
+      "category": "国际",
+      "summary": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，联合国气候谈判无果而终，古特雷斯警告科学不容置疑；地球正在变热，饥饿正在蔓延，联合国警告：16个地区面临严重粮食危机；声援巴勒斯坦人民国际日，秘书长呼吁落实合法自决权、推进两国方案。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143275",
+      "publishedAt": "2026-11-28T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -689,6 +724,24 @@
         "商业",
         "科技",
         "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143277",
+      "title": "【世界进行时】2026年11月27日",
+      "category": "国际",
+      "summary": "本期要点：COP31气候谈判无果而终：古特雷斯警告“科学不容置疑”；古特雷斯呼吁就全球人工智能安全框架展开磋商，警告将出现历史性的权力转移；安理会讨论乌克兰局势；世卫组织总干事谭德塞访问古巴，宣布提供200万美元疫苗支持及医疗设备。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143277",
+      "publishedAt": "2026-11-27T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -1637,59 +1690,6 @@
       "sourceId": "un-news-zh",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143247",
       "publishedAt": "2026-11-21T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmn0d4pnrj31o/trad#4",
-      "title": "中美俄「三巨頭」會晤的台前幕後",
-      "category": "国际",
-      "summary": "BBC記者從深圳帶你回顧這場中美俄「三巨頭」峰會的台前幕後。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmn0d4pnrj31o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-20T16:16:46.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143245",
-      "title": "【世界进行时】2026年11月20日",
-      "category": "国际",
-      "summary": "本期要点：国际法院裁定缅甸对罗兴亚人实施种族灭绝；古特雷斯呼吁就“杀人机器人”制定具有法律约束力的文书；苏丹：无人机袭击激增对平民造成的致命影响；儿基会：全球每四分钟就有一名儿童死于暴力；联合国报告：干扰内分泌化学物质可能在出生前影响人体健康；经巴拿马北上人流减少九成，拉美移民转向新路线。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143245",
-      "publishedAt": "2026-11-20T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143242",
-      "title": "【前方视野】1.5摄氏度临界点逼近：中国如何回答气候变化时代的转型之问",
-      "category": "国际",
-      "summary": "从工业革命以来，人类从未像今天这样清晰地感受到自身活动与地球系统之间的关联。持续刷新的高温纪录、愈发频繁的极端天气，都在提醒国际社会，应对气候变化的窗口正在收窄。在土耳其举行的第31届联合国气候变化框架公约缔约方大会（COP31）上，各国围绕减排目标、能源转型、气候融资和绿色贸易展开激烈讨论。面对全球升温可能在未来十年内跨越1.5摄氏度关键门槛的警示，中国国",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143242",
-      "publishedAt": "2026-11-20T12:00:00.000Z",
       "tags": [
         "国际",
         "公共政策",
