@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:31:00.909Z",
-  "expiresAt": "2026-11-29T19:31:00.909Z",
+  "generatedAt": "2026-11-29T21:49:17.820Z",
+  "expiresAt": "2026-11-30T03:49:17.820Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,491 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-30/10739790.shtml",
+      "title": "神舟二十三号载人飞船返回舱舱门打开",
+      "category": "综合",
+      "summary": "新华社快讯：神舟二十三号载人飞船返回舱舱门打开，张志远、黎家盈、齐尚·阿里3名航天员即将出舱。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739790.shtml",
+      "publishedAt": "2026-11-29T21:35:41.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-30/10739789.shtml",
+      "title": "神舟二十三号载人飞船返回舱在东风着陆场着陆",
+      "category": "综合",
+      "summary": "新华社快讯：神舟二十三号载人飞船返回舱在东风着陆场着陆。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739789.shtml",
+      "publishedAt": "2026-11-29T21:23:13.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-30/10739788.shtml",
+      "title": "神舟二十三号载人飞船返回舱主伞打开",
+      "category": "综合",
+      "summary": "新华社快讯：神舟二十三号载人飞船返回舱主伞打开。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739788.shtml",
+      "publishedAt": "2026-11-29T21:09:52.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
+      "title": "神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
+      "category": "综合",
+      "summary": "新华社快讯：神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
+      "publishedAt": "2026-11-29T20:58:49.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml",
+      "title": "神舟二十三号载人飞船轨道舱与返回舱分离",
+      "category": "综合",
+      "summary": "新华社快讯：神舟二十三号载人飞船轨道舱与返回舱分离。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml",
+      "publishedAt": "2026-11-29T20:33:40.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/11-30/10739785.shtml",
+      "title": "直播外链：神舟二十三号载人飞船返回舱着陆",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/iframe/2026/11-30/10739785.shtml",
+      "publishedAt": "2026-11-29T20:01:56.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-30/10739784.shtml",
+      "title": "直播海报：神舟二十三号载人飞船返回东风着陆场",
+      "category": "综合",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739784.shtml",
+      "publishedAt": "2026-11-29T20:01:52.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml",
+      "title": "神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单",
+      "category": "综合",
+      "summary": "神舟二十三号飞船返回在即，航天员乘组朱杨柱、张志远、黎家盈，自今年5月25日进驻中国空间站以来，在轨驻留已有6个月，6个月来，乘组圆满完成出舱活动，多项空间科学实验、试验有序推进。一起回顾神舟二十三号乘组这半年的“太空出差”成绩单。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml",
+      "publishedAt": "2026-11-29T18:57:27.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
+      "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+      "category": "综合",
+      "summary": "中新网北京11月29日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
+      "publishedAt": "2026-11-29T15:52:04.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
+      "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
+      "category": "综合",
+      "summary": "为了躲避监管，骗子不再只诱导线上转账，而是哄骗受害人购买黄金，并把黄金藏在奶粉罐里寄出。近日，湖北武汉一名女子就遭遇了这样的骗局。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
+      "publishedAt": "2026-11-29T15:02:03.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
+      "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+      "category": "综合",
+      "summary": "伊拉克最高司法委员会当地时间11月29日发表声明称，伊拉克卡尔赫刑事法院以加入极端组织“伊斯兰国”的罪名，判处该组织7名法国籍成员终身监禁，另外两名法国籍成员被判处15年监禁。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
+      "publishedAt": "2026-11-29T14:59:05.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml",
+      "title": "张明敏香港首办个人演唱会 唱响《我的中国心》",
+      "category": "综合",
+      "summary": "中新网香港11月29日电 (记者 戴小橦)现年70岁的香港歌手张明敏《我的中国心》巡回演唱会香港站，28日晚在香港启德体育园启德体艺馆(竞技场)上演。这是张明敏出道40余年首次在香港举办个人专场演唱会。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml",
+      "publishedAt": "2026-11-29T14:47:52.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
+      "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
+      "category": "综合",
+      "summary": "中新网北京11月29日电(记者 岳川)“中华体育精神是‘顽强拼搏’背后无数次‘再顶一下’的坚持，是‘科学求实’前提下拼尽全力却不盲目硬扛的清醒，更是一代代体育人薪火相传的‘为国争光’的信念与担当。”举重奥运冠军侯志慧这样阐述她对中华体育精神的理解。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
+      "publishedAt": "2026-11-29T14:33:50.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
+      "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
+      "category": "综合",
+      "summary": "中新社成都11月29日电 (王利文)2026年成都国际乒联混合团体世界杯(“成都混团世界杯”)29日开赛。中国队一日双赛，在小组赛中先后以8:1战胜巴西队、印度队，取得两连胜。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
+      "publishedAt": "2026-11-29T14:31:34.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad#3",
+      "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
+      "category": "国际",
+      "summary": "台灣「九合一」地方選舉落幕，國民黨守住雙北，民進黨則擴大地方執政版圖。選後有人歡慶、有人失望，學者認為藍綠各有斬獲，而蔣萬安、沈伯洋等新生代政治人物的表現，也為2028年總統大選增添變數。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T14:12:01.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739771.shtml",
+      "title": "广西第十一届残运会暨第六届特奥会首金诞生",
+      "category": "综合",
+      "summary": "中新网北海11月29日电 (张广权 翟李强)11月29日，广西壮族自治区第十一届残疾人运动会暨第六届特殊奥林匹克运动会(以下简称：残特奥会)在北海开赛。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739771.shtml",
+      "publishedAt": "2026-11-29T14:03:58.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml",
+      "title": "【百万庄小课堂】冰雪季当心：寒冷环境警惕代谢“收支错位”",
+      "category": "综合",
+      "summary": "冬季冰雪运动、户外赏雪时不少人在户外不觉得饿，回到暖和屋里就想吃高热量食物，这种现象本质是人体体温调节优先级高于摄食调节，在激素、血液重新分布的共同作用下，能量消耗与食欲信号出现了时间差，从而形成代谢“收支错位”。在青海等高海拔地区，这一现象会更为明显。如何在低温环境下避免这种代谢“收支错位”？记者前往国家区域医疗中心(青海)西安交通大学第一附属医院青海医院",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml",
+      "publishedAt": "2026-11-29T14:02:15.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/11-29/10739768.shtml",
+      "title": "圭亚那：在“世界针灸周”遇见“中国”",
+      "category": "综合",
+      "summary": "中新网圭亚那乔治敦11月29日电 (林春茵 洪顾麒 周树林)一枚银针、一碟药膳、一只中药香囊、一套太极拳……近日，第22批中国援圭亚那医疗队在圭亚那首都乔治敦驻地举办“世界针灸周”主题文化交流活动。中国驻圭亚那大使杨扬、圭亚那大学孔子学院师生及当地外交、医疗等领域人士共襄盛举。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739768.shtml",
+      "publishedAt": "2026-11-29T14:00:40.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739766.shtml",
+      "title": "成都混团世界杯开赛 国际乒联主席谈赛制发展与赛事前景",
+      "category": "综合",
+      "summary": "中新社成都11月29日电 (王利文)2026年成都国际乒联混合团体世界杯(简称“成都混团世界杯”)29日在成都开赛。国际乒乓球联合会主席、国际奥委会委员佩特拉·索林表示，混合团体赛制2028年将首次亮相洛杉矶奥运会，“将男女运动员凝聚在同一队伍并肩作战，充分彰显了乒乓球运动的平等精神和未来方向”。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739766.shtml",
+      "publishedAt": "2026-11-29T13:59:04.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml",
+      "title": "短道速滑世巡赛上海站收官 荷兰队获5金成最大赢家",
+      "category": "综合",
+      "summary": "中新社上海11月29日电 (记者 缪璐)2026—2027赛季国际滑联短道速滑世界巡回赛上海站29日收官。本站赛事共产生9枚金牌，荷兰队获得男子和女子500米、男子1000米个人单项、男子5000米接力、2000米混合团体接力5枚金牌，成为最大赢家。中国队本站在男子500米个人单项和女子3000米接力项目中均收获铜牌。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml",
+      "publishedAt": "2026-11-29T13:56:22.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
+      "title": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕",
+      "category": "综合",
+      "summary": "中新网漳州11月29日电 (张金川 林昕蓉 杨婉真)11月29日，以“数智技术驱动中医药研究范式变革”为主题的第四届“中医药前沿交叉技术”博士后学术交流活动在福建漳州开幕。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
+      "publishedAt": "2026-11-29T13:55:30.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
+      "title": "中俄经贸往来升温 专家建议延伸产业链合作",
+      "category": "综合",
+      "summary": "中新网广州11月29日电 (记者 程景伟)俄罗斯会展企业ITE集团首席执行官德米特里近日在广州表示，在他看来，真正值得中国企业关注的已不是俄罗斯“有没有市场”，而是在汽车、智能手机、工程机械、工业设备等主力品类中，中国供给已从俄罗斯的进口“备选”变为“默认选项”。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
+      "publishedAt": "2026-11-29T13:52:13.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
+      "title": "四川阿坝县文旅推介走进广州 对接大湾区客源市场",
+      "category": "综合",
+      "summary": "中新网广州11月29日电 (记者 程景伟)以“四川有个阿坝县·跨粤山海来相见”为主题的推介活动29日在广州举行。此次阿坝县以独立城市文旅品牌形象系统对接粤港澳大湾区客源市场，加快推进“川甘青结合部生态文化旅游目的地”建设。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
+      "publishedAt": "2026-11-29T13:50:17.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-29/10739761.shtml",
+      "title": "韩红获颁香港“行政长官社区服务奖状”",
+      "category": "综合",
+      "summary": "中新网香港11月29日电 (记者 戴小橦)香港特区2026年度勋衔颁授典礼11月28日至29日在香港礼宾府宴会厅举行。中国内地歌手、北京韩红爱心慈善基金会发起人韩红获颁“行政长官社区服务奖状”。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739761.shtml",
+      "publishedAt": "2026-11-29T13:40:07.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
+      "title": "“人工智能+” 战略：一道加法题，云南怎么做？",
+      "category": "综合",
+      "summary": "中新网昆明11月29日电 (记者 缪超 陈静)正在昆明召开的中国共产党云南省第十二次代表大会，把深入实施“人工智能+”战略写进未来五年“必须”做的规划中。观察这道题，云南拟从两端同时落笔：一端把绿电和矿产变成算力底座；另一端，让算力和智能体走进车间、飞向天空。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
+      "publishedAt": "2026-11-29T13:36:51.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/11-29/10739759.shtml",
+      "title": "海外华文媒体探访云南和顺古镇 冀把侨乡故事讲给世界听",
+      "category": "综合",
+      "summary": "中新网云南保山11月29日电 (时文枝)“和顺古镇空间规模不大，但文化根脉深厚、内涵覆盖维度广，是一座文化密度极高的特色古镇，也是中华传统文化的一个生动缩影。”29日，参加“侨见云南·四海同声”2026年海外华文媒体云南行的美国《美中报导》总编辑禤志文，在结束和顺古镇的参访行程后感慨不已。“这里的故事值得写，更值得带回去讲给更多海外读者听。”",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739759.shtml",
+      "publishedAt": "2026-11-29T13:34:18.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dxw/2026/11-29/10739739.shtml",
+      "title": "东西问·知味东方丨泰国总理阿努廷深圳夜吃潮汕砂锅粥，烟火气里见乡土情怀",
+      "category": "综合",
+      "summary": "中新社记者 程景伟",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dxw/2026/11-29/10739739.shtml",
+      "publishedAt": "2026-11-29T13:25:54.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
       "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
@@ -94,474 +579,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739754.shtml",
       "publishedAt": "2026-11-29T13:20:20.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739750.shtml",
-      "title": "良法善治·回响｜把法律交给人民",
-      "category": "综合",
-      "summary": "定格两个瞬间，读懂一堂大课。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739750.shtml",
-      "publishedAt": "2026-11-29T13:19:58.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
-      "title": "广西河池推出AI“数字三姐”开展精准普法",
-      "category": "综合",
-      "summary": "中新网河池11月29日电 (覃宏克)广西壮族自治区司法厅29日介绍，河池市充分挖掘民族文化资源，将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道，同时推动普法融入校园教育和基层矛盾纠纷化解，回应不同群体的法律需求。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
-      "publishedAt": "2026-11-29T13:18:44.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-29/10739752.shtml",
-      "title": "港科大举办无人机汇演和晚宴庆祝35周年校庆",
-      "category": "综合",
-      "summary": "中新网香港11月29日电 香港科技大学(简称“港科大”)28日晚在维多利亚港举行无人机汇演，并在香港会议展览中心举办晚宴，庆祝该校35周年校庆。全国政协副主席梁振英、香港特区政府教育局局长蔡若莲等逾1300位各界嘉宾聚首，共同庆祝。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739752.shtml",
-      "publishedAt": "2026-11-29T13:11:27.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
-      "title": "新一届云南省委领导班子选举产生 莫高义当选省委书记",
-      "category": "综合",
-      "summary": "中新网昆明11月29日电 (记者 陈静 缪超)中共云南省委十二届一次全会29日在昆明举行。会议选举莫高义为省委书记，刘奇凡、刘洪建为省委副书记。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
-      "publishedAt": "2026-11-29T13:10:47.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739749.shtml",
-      "title": "中国计算机学会计算机博物馆在浙江东阳开馆",
-      "category": "综合",
-      "summary": "中新网金华11月29日电 (刘子琳)“孩子被这个体验展项‘硬控’住了。”11月29日，在浙江金华东阳中国计算机学会计算机博物馆(下称：“计算机博物馆”)，福州大学计算机专业教师印佳丽带着两岁半的孩子体验数据分析之旅展项时说。一个小球从入口落下，沿着管道缓缓滑动，小朋友目不转睛地盯着整个过程，一玩就是一个多小时。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739749.shtml",
-      "publishedAt": "2026-11-29T13:02:05.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739748.shtml",
-      "title": "美食文旅节目《寻味山海》在北京昌平觅燕山栗林好风味",
-      "category": "综合",
-      "summary": "中新网北京11月29日电 大型风物美食文旅节目《寻味山海》28日晚在总台综合频道播出，观众跟随主持人走进北京市昌平区，共赴燕山栗林下的风物之约。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739748.shtml",
-      "publishedAt": "2026-11-29T12:57:22.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739746.shtml",
-      "title": "2026年粤港澳大湾区匹克球公开赛广州站开赛",
-      "category": "综合",
-      "summary": "中新网广州11月29日电 (记者 张璐)2026年粤港澳大湾区匹克球公开赛广州站暨南粤杯匹克球精英赛CPC-600(简称“赛事”)11月27日至28日举行，汇聚来自全国各地的顶尖参赛选手、奥运冠军和世界冠军等参加。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739746.shtml",
-      "publishedAt": "2026-11-29T12:56:52.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739745.shtml",
-      "title": "（乡村行·看振兴）贵州水城：农民画讲述幸福故事",
-      "category": "综合",
-      "summary": "中新网贵阳11月29日电 (记者 张伟)在贵州省六盘水市水城农民画院内，一幅幅色彩浓烈、构图自由奔放的水城农民画依次陈列，苗族、彝族、布依族等各族农民绘制的画卷，向海内外讲述乌蒙山区民众的幸福故事，彰显乡村振兴的美好生活图景。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739745.shtml",
-      "publishedAt": "2026-11-29T12:56:02.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739747.shtml",
-      "title": "财经调查丨耗资数千万元村民仍挑水 惠民饮水工程成“纯摆设”",
-      "category": "综合",
-      "summary": "近期，总台《财经调查》接到部分地区的群众反映，部分村庄由财政资金建设的农村供水工程并没有发挥应有作用，有的长期闲置荒废，形同“摆设”。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739747.shtml",
-      "publishedAt": "2026-11-29T12:55:06.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739744.shtml",
-      "title": "财经调查丨投资千万元饮水工程没通水！惠民饮水工程打水漂",
-      "category": "综合",
-      "summary": "根据群众反映的线索，总台《财经调查》记者来到河南省洛宁县进行走访调查。洛宁县东宋镇的一处取水点，聚集了不少拿着水桶等候取水的村民。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739744.shtml",
-      "publishedAt": "2026-11-29T12:54:00.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/11-29/10739743.shtml",
-      "title": "经典艺术歌曲亮相香港 音乐家石倚洁、陈萨同台献艺",
-      "category": "综合",
-      "summary": "中新网香港11月29日电 大湾区国际戏剧节系列演出“石倚洁×陈萨中国艺术歌曲音乐会”28日晚登陆香港文化中心音乐厅，为2026年“国风国韵飘香江”系列活动画上圆满句号。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739743.shtml",
-      "publishedAt": "2026-11-29T12:50:54.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739738.shtml",
-      "title": "南北风物荟萃福州 “八方风物市集”鸣锣开市",
-      "category": "综合",
-      "summary": "中新网福州11月29日电 (叶秋云)29日，2026年全国省级旅游集团联盟年会配套活动——“八方风物市集”在福建经贸会展中心鸣锣开市，与正在举行的2026年海上丝绸之路国际文化旅游节联动，再添一处文旅新场景。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739738.shtml",
-      "publishedAt": "2026-11-29T12:49:18.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739737.shtml",
-      "title": "从一粒稻米起，如何讲述万年前的浙江？",
-      "category": "综合",
-      "summary": "中新网金华11月29日电(董易鑫)时间回到约一万年前，浙江金华浦江的先民尝试种稻。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739737.shtml",
-      "publishedAt": "2026-11-29T12:48:24.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739742.shtml",
-      "title": "财经调查丨饮水工程糊涂账 四个部门竟有四种说法",
-      "category": "综合",
-      "summary": "根据群众反映的线索，总台《财经调查》记者来到河南省洛宁县进行走访调查。2024年，由洛宁县住房和城乡建设局牵头，投资2800多万元，在洛宁县东宋镇大宋村、小宋村等3个乡镇5个村，建设供排水一体化项目。项目内容包括：污水管网、供水管网及其他配套设施等工程。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739742.shtml",
-      "publishedAt": "2026-11-29T12:46:52.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/11-29/10739740.shtml",
-      "title": "在产业结构变化中强信心",
-      "category": "综合",
-      "summary": "信心在哪里？在一线，在现场。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/11-29/10739740.shtml",
-      "publishedAt": "2026-11-29T12:44:44.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/11-29/10739735.shtml",
-      "title": "宁夏银川：山野间飘起“咖啡香”",
-      "category": "综合",
-      "summary": "11月29日，银川贺兰山东麓，一辆辆移动咖啡车沿路停靠，吸引不少游客驻足品尝。近年来，轻量化流动户外消费悄然兴起，为城市近郊游增添新意，也带动当地文旅消费不断升温。中新社记者 于晶 摄 11月29日，银川贺兰山东麓，一辆辆移动咖啡车沿路停靠，吸引不少游客驻足品尝。近年来，轻量化流动户外消费悄然兴起，为城市近郊游增添新意，也带动当地文旅消费不断升温。中新社记者",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739735.shtml",
-      "publishedAt": "2026-11-29T12:39:39.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/11-29/10739736.shtml",
-      "title": "《思想的闪电：马克思的预言》新书研讨会在京举行",
-      "category": "综合",
-      "summary": "中新网北京11月29日电(记者 高凯)通俗理论读物《思想的闪电：马克思的预言》新书研讨会日前在北京浙版大厦举行。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739736.shtml",
-      "publishedAt": "2026-11-29T12:37:35.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739734.shtml",
-      "title": "迎接智能时代 中国青少年科技教育工作者协会发布首个五年规划",
-      "category": "综合",
-      "summary": "中新网北京11月29日电 (记者 孙自法)中国青少年科技教育工作者协会11月29日向媒体发布信息说，2026中国青少年科技教育工作者协会年会暨科技教育成果展览28日在深圳开幕，作为该协会首个五年规划，《中国青少年科技教育工作者协会“十五五”发展规划(2026—2030年)》在开幕式上发布，迎接智能时代，提出“赋能成长、点燃梦想”的核心理念。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739734.shtml",
-      "publishedAt": "2026-11-29T12:34:15.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739733.shtml",
-      "title": "37个国家和地区2000名选手登顶广州塔",
-      "category": "综合",
-      "summary": "中新网广州11月29日电 (记者 蔡敏婕)2026第十三届广州塔国际登高赛29日在广州鸣笛开跑并完赛。本届赛事吸引来自37个国家和地区的2000名选手齐聚珠江之畔，攀登2738级阶梯，丈量城市高度。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739733.shtml",
-      "publishedAt": "2026-11-29T12:33:23.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739731.shtml",
-      "title": "罗文当选河北省委书记",
-      "category": "综合",
-      "summary": "11月29日下午，中国共产党河北省第十一届委员会在石家庄举行第一次全体会议。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739731.shtml",
-      "publishedAt": "2026-11-29T12:28:01.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739729.shtml",
-      "title": "黑龙江省气象台发布道路结冰和降雪预报",
-      "category": "综合",
-      "summary": "中新网哈尔滨11月29日电(记者 王妮娜)黑龙江省气象台11月29日发布道路结冰和降雪预报：预计11月29日夜间至12月1日白天，受降雪和冻融交替影响，黑龙江省多地将出现对交通有较大影响的道路积雪、结冰或雪阻。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739729.shtml",
-      "publishedAt": "2026-11-29T12:20:38.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dxw/2026/11-29/10739713.shtml",
-      "title": "东西问·兰花奖丨亚当·福斯特：斯诺夫妇为鉴，美中人民之间的理解永远值得追求",
-      "category": "综合",
-      "summary": "作者 肖欣 吴昕妮",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dxw/2026/11-29/10739713.shtml",
-      "publishedAt": "2026-11-29T12:14:10.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/11-29/10739723.shtml",
-      "title": "聚焦文明互鉴，中外学者共探平等对话与共同发展之道",
-      "category": "综合",
-      "summary": "中新网北京11月29日电 (记者 曾玥)北京师范大学中国文化国际传播研究院第17届年会暨“文明的多元共生与互鉴发展”学术论坛近日在北京开幕。近百名来自中、美、法、德、意等国的专家学者齐聚一堂，围绕文化主体性、文明交流史等命题展开研讨，探讨不同文明在平等对话中相互理解、共同发展的路径。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739723.shtml",
-      "publishedAt": "2026-11-29T12:03:52.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/11-29/10739720.shtml",
-      "title": "中国·余姚2026四明山越野赛圆满收官",
-      "category": "综合",
-      "summary": "中新网宁波11月29日电(肖健)11月29日，中国·余姚2026四明山越野赛在余姚四明山区鸣枪开赛，来自国内各地的2000余名越野跑爱好者相聚浙东群山，共赴这场四明之巅的山野征途。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739720.shtml",
-      "publishedAt": "2026-11-29T12:02:06.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739718.shtml",
-      "title": "广西下达2026年水库移民资金37.7亿元",
-      "category": "综合",
-      "summary": "中新网南宁11月29日电(王以照)广西壮族自治区财政厅29日介绍，该厅近日下达2026年中央和自治区水库移民资金37.7亿元，同比增长3.5%。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739718.shtml",
-      "publishedAt": "2026-11-29T12:01:31.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/11-29/10739717.shtml",
-      "title": "厦门口岸今年出入境旅客量破600万人次 台胞同比增超25%",
-      "category": "综合",
-      "summary": "中新社厦门11月29日电 (吴冠标)厦门边检总站高崎边检站29日通报称，截至当天12时，厦门口岸今年以来出入境旅客总量突破600万人次，同比增长近10%，较去年提前28天达到该量级。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739717.shtml",
-      "publishedAt": "2026-11-29T11:56:37.000Z",
       "tags": [
         "国内",
         "社会",
@@ -659,7 +676,7 @@
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad#3",
-      "title": "台灣「九合一」選舉落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+      "title": "台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長",
       "category": "国际",
       "summary": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
       "source": "BBC 中文",
@@ -1465,23 +1482,6 @@
         "教育",
         "健康",
         "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cj5y1xdgv0x7o/trad#3",
-      "title": "黃仁勳回歸輝達 特朗普稱曾出手斡旋",
-      "category": "国际",
-      "summary": "輝達（Nvidia）共同創辦人黃仁勳辭職僅11天後突然重返公司，帶動輝達股價大幅反彈。董事會此前曾表明無意讓他復職。然而特朗普聲稱曾親自出面斡旋，促成黃仁勳本次回歸。這場復職風波也凸顯了科技巨頭與政治權力之間的複雜關係。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cj5y1xdgv0x7o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-24T09:56:39.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
       ],
       "hot": false
     },

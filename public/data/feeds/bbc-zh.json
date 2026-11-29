@@ -5,6 +5,13 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad#3",
+      "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
+      "meta": "BBC 中文 · 2026/11/29",
+      "url": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T14:12:01.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad#0",
       "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
       "meta": "BBC 中文 · 2026/11/29",
@@ -34,7 +41,7 @@
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad#3",
-      "title": "台灣「九合一」選舉落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+      "title": "台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長",
       "meta": "BBC 中文 · 2026/11/28",
       "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-28T18:21:05.000Z"
@@ -145,13 +152,6 @@
       "publishedAt": "2026-11-24T14:54:54.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cj5y1xdgv0x7o/trad#3",
-      "title": "黃仁勳回歸輝達 特朗普稱曾出手斡旋",
-      "meta": "BBC 中文 · 2026/11/24",
-      "url": "https://www.bbc.com/zhongwen/articles/cj5y1xdgv0x7o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-24T09:56:39.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwe85gr487dno/trad#5",
       "title": "Anthropic公司或許已解決重大數學難題：黎曼猜想",
       "meta": "BBC 中文 · 2026/11/23",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-10-20T07:42:45.000Z"
     }
   ],
-  "updatedAt": "2026-11-29T13:31:00.909Z",
+  "updatedAt": "2026-11-29T21:49:17.820Z",
   "provider": "OneBench 公共资讯快照"
 }
