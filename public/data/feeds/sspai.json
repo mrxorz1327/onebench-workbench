@@ -5,6 +5,13 @@
   "title": "少数派",
   "items": [
     {
+      "id": "sspai-https://sspai.com/post/119766",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "meta": "少数派 · 2026/11/29",
+      "url": "https://sspai.com/post/119766",
+      "publishedAt": "2026-11-29T23:29:35.000Z"
+    },
+    {
       "id": "sspai-https://sspai.com/post/119133",
       "title": "ArcZip：更关心「下一步」的解压工具",
       "meta": "少数派 · 2026/11/29",
@@ -66,15 +73,8 @@
       "meta": "少数派 · 2026/11/26",
       "url": "https://sspai.com/post/117510",
       "publishedAt": "2026-11-26T03:13:53.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119560",
-      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-      "meta": "少数派 · 2026/11/26",
-      "url": "https://sspai.com/post/119560",
-      "publishedAt": "2026-11-26T00:08:07.000Z"
     }
   ],
-  "updatedAt": "2026-11-29T21:49:17.820Z",
+  "updatedAt": "2026-11-30T03:31:12.215Z",
   "provider": "OneBench 公共资讯快照"
 }
