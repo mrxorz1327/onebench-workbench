@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:53:03.256Z",
-  "expiresAt": "2026-12-02T11:53:03.256Z",
+  "generatedAt": "2026-12-03T07:45:53.164Z",
+  "expiresAt": "2026-12-03T13:45:53.164Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-02/10741283.shtml",
-      "title": "印尼盾对美元汇率触及18400关口 创历史新低",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10742012.shtml",
+      "title": "产业规模突破7300亿元！我国智能康复辅具产业加速发展",
       "category": "综合",
-      "summary": "中新社雅加达12月2日电 （记者 李志全）印度尼西亚本币今年以来持续走弱。2日，印尼盾对美元汇率盘中触及1美元兑18400印尼盾，再创历史新低。",
+      "summary": "第六届中国康复辅助器具产业创新大会今天在江苏苏州开幕，民政部党组书记、部长李常官在会上介绍，近年来，我国康复辅助器具产业持续扩容提质，2026年产业规模突破7300亿元，康复辅助器具产品达1万多种，相关经营主体近24万家，京津冀、长三角、粤港澳大湾区已形成49个产业集聚区和特色产业园，产业布局持续完善；康复辅具的应用场景不断丰富，目前我国已建成43个康复辅助",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741283.shtml",
-      "publishedAt": "2026-12-02T05:43:53.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742012.shtml",
+      "publishedAt": "2026-12-03T07:41:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +50,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-02/10741285.shtml",
-      "title": "全球最大非伴生天然气田3万吨级海洋平台在山东青岛开建",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-03/10742011.shtml",
+      "title": "美众议院拟投票永久禁止中国车进入美国 中方：希停止将经贸问题政治化",
       "category": "综合",
-      "summary": "中新社山东青岛12月2日电 (记者 胡耀杰)中国海油旗下海洋石油工程股份有限公司(简称“海油工程”)2日发布消息称，卡塔尔NFPS COMP5总包项目当日在海油工程青岛国际高端装备制造基地开工建造。该项目是全球最大非伴生天然气田——卡塔尔北方气田维稳增产工程的重要组成部分，对深化中卡两国能源合作、高质量共建“一带一路”具有重要意义。",
+      "summary": "中新网北京12月3日电 (记者 张蔚然)中国外交部发言人毛宁3日主持例行记者会。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741285.shtml",
-      "publishedAt": "2026-12-02T05:43:45.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742011.shtml",
+      "publishedAt": "2026-12-03T07:41:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +68,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-02/10741279.shtml",
-      "title": "美国政商界人士缅怀“股神”巴菲特",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-03/10742008.shtml",
+      "title": "世界气象组织：有记录以来最强厄尔尼诺预计持续至2027年3月",
       "category": "综合",
-      "summary": "中新社纽约12月1日电 (记者 王帆)美国著名投资人、伯克希尔-哈撒韦公司荣誉董事长沃伦·巴菲特于12月1日去世，终年96岁。消息传出后，美国政商界人士纷纷发文悼念，缅怀这位被誉为“股神”的传奇人物。",
+      "summary": "当地时间12月3日，世界气象组织发布最新厄尔尼诺与拉尼娜现象预测报告指出，本轮厄尔尼诺现象是自1950年有现代观测记录以来最强的一次，预计于今年12月至明年1月达到峰值，并将至少持续至2027年3月。即使其强度减弱，对全球气温、降水及海洋生态系统的影响仍将持续较长时间。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741279.shtml",
-      "publishedAt": "2026-12-02T05:43:11.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742008.shtml",
+      "publishedAt": "2026-12-03T07:37:13.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +86,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-02/10741284.shtml",
-      "title": "中老铁路开通运营五周年 累计发送旅客超8200万人次",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10742006.shtml",
+      "title": "把一捧边关土装进背包——一位西藏墨脱16年老兵的最后一次巡逻",
       "category": "综合",
-      "summary": "中新社昆明12月2日电 (记者 王东宇 刘文文)记者从中国国家铁路集团有限公司(简称“国铁集团”)获悉，截至12月2日，中老铁路开通运营满五年，累计发送旅客超8200万人次、货物超9600万吨，“黄金大通道”辐射带动效应日益显现。",
+      "summary": "中新网拉萨12月3日电 题：把一捧边关土装进背包——一位西藏墨脱16年老兵的最后一次巡逻",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741284.shtml",
-      "publishedAt": "2026-12-02T05:42:45.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742006.shtml",
+      "publishedAt": "2026-12-03T07:35:05.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +104,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/fz/2026/12-02/10741286.shtml",
-      "title": "虚构“挂床住院”套取医保基金 五人均被判刑",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-03/10742004.shtml",
+      "title": "西藏第十一次党代会报告从民生等八个方面科学部署今后五年重点任务",
       "category": "综合",
-      "summary": "□ 本报记者 王家梁 胡特旗",
+      "summary": "中新网拉萨12月3日电 (卢鑫 赵朗)12月2日，西藏自治区第十一次党代会新闻发布会在拉萨召开。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741286.shtml",
-      "publishedAt": "2026-12-02T05:41:17.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742004.shtml",
+      "publishedAt": "2026-12-03T07:34:05.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,14 +122,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-02/10741280.shtml",
-      "title": "斯诺克英锦赛：赵心童、张安达晋级 中国军团5人跻身16强",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10742007.shtml",
+      "title": "华中师范大学发布“禁犬令”：校内所有教学区、食堂、学生宿舍区等场所，全天候禁止携带犬只进入",
       "category": "综合",
-      "summary": "中新社英国约克12月2日电 2026斯诺克英锦赛当地时间12月1日在英国约克展开首轮(32进16)最后4场较量，中国球手4人出战取得2胜2负，赵心童、张安达晋级。本届赛事16强至此全部产生，加上此前晋级的常冰玉、丁俊晖和吴宜泽，中国球手占据5席。",
+      "summary": "华中师范大学发布“禁犬令”：校内所有教学区、办公区、食堂、学生宿舍区及公共绿地等场所，全天候禁止携带犬只进入",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741280.shtml",
-      "publishedAt": "2026-12-02T05:37:02.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742007.shtml",
+      "publishedAt": "2026-12-03T07:32:59.000Z",
       "tags": [
         "国内",
         "社会",
@@ -140,14 +140,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-02/10741278.shtml",
-      "title": "曲靖马龙：“五星工程”推动新的社会阶层人士统战工作提质增效",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10741991.shtml",
+      "title": "校地协同激活创新动能 北大项目组团扎根武汉",
       "category": "综合",
-      "summary": "近年来，云南省曲靖市马龙区以新的社会阶层人士联谊组织规范化建设为抓手，深入实施星斗、星海、星火、星光、星雨“五星工程”，推动新的社会阶层人士工作由“组织起来”向“发挥作用”深度转型，为全区经济社会高质量发展注入统战动能。",
+      "summary": "中新网武汉12月3日电 (张芹 陈迎)“武汉杯”第三届北京大学创新创业大赛颁奖仪式3日在武汉经济技术开发区举行。22个决赛项目分获冠、亚、季军及金奖、银奖，10个优质项目现场签约落地。此外，10家投资机构与大赛组委会签订战略合作协议，总规模1亿元的“武汉未名人才创业投资基金”同步启动组建。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741278.shtml",
-      "publishedAt": "2026-12-02T05:33:48.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741991.shtml",
+      "publishedAt": "2026-12-03T07:32:43.000Z",
       "tags": [
         "国内",
         "社会",
@@ -158,14 +158,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-02/10741281.shtml",
-      "title": "转卖亡夫剩余止痛药牟利 女子获刑六个月",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10741992.shtml",
+      "title": "第29届冬交会开幕 俄罗斯与埃塞俄比亚担任双主宾国",
       "category": "综合",
-      "summary": "本报记者 崔东凯 张冲",
+      "summary": "中新社海口12月3日电 (记者 王晓斌)2026年第29届中国(海南)国际热带农产品冬季交易会(简称“冬交会”)3日在海南国际会展中心开幕。本届冬交会设九大展区，展览面积7.5万平方米，作为海南自贸港封关运作后首个完整年度的冬交会，展会在国际化布局与产销对接机制上出现若干值得关注的变化。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741281.shtml",
-      "publishedAt": "2026-12-02T05:32:40.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741992.shtml",
+      "publishedAt": "2026-12-03T07:31:11.000Z",
       "tags": [
         "国内",
         "社会",
@@ -176,14 +176,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741276.shtml",
-      "title": "台舆论怒斥日本长崎将把南京大屠杀改称“南京事件”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10741982.shtml",
+      "title": "2026年“宪法宣传周”广东林业法治宣传活动启动",
       "category": "综合",
-      "summary": "中新网12月2日电(燕新台)据报道，日本长崎市11月27日召开长崎核爆资料馆运营审议会议，公布更新版展陈资料，将有关南京大屠杀的展陈解说文案改为“南京事件”。",
+      "summary": "中新网肇庆12月3日电 (程景伟 林荫)今年12月4日是第十三个国家宪法日。以“法治林业·绿美广东”为主题的2026年“宪法宣传周”广东林业法治宣传活动3日在肇庆星湖国家级风景名胜区启动。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741276.shtml",
-      "publishedAt": "2026-12-02T05:32:20.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741982.shtml",
+      "publishedAt": "2026-12-03T07:30:23.000Z",
       "tags": [
         "国内",
         "社会",
@@ -194,14 +194,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-02/10741277.shtml",
-      "title": "警方提醒：身份证后4位千万别乱发！",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10741997.shtml",
+      "title": "“输血兜底”转“造血赋能” 贵州脱贫人口务工就业达382.24万人",
       "category": "综合",
-      "summary": "近日，“身份证后四位千万别乱发”的话题，引发网友关注。据介绍，身份证号的每一位数字，都有特殊的含义。",
+      "summary": "中新网贵阳12月3日电 (记者 刘美伶)截至2026年10月底，贵州全省脱贫人口(含防止返贫致贫监测对象)务工就业规模达382.24万人。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741277.shtml",
-      "publishedAt": "2026-12-02T05:27:54.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741997.shtml",
+      "publishedAt": "2026-12-03T07:29:15.000Z",
       "tags": [
         "国内",
         "社会",
@@ -212,14 +212,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/life/2026/12-02/10741275.shtml",
-      "title": "拍照自带高光？这类美瞳走红，眼科医生提醒→",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-03/10742003.shtml",
+      "title": "毛宁：日方应立即停止一切侵权挑衅举动",
       "category": "综合",
-      "summary": "最近，定轴高光美瞳在社交平台走红，这类产品自带“水光感”，通常会在瞳孔下方位置固定透出一抹高光，被网友称作“拍照神器”。然而，也有网友称，佩戴没多久就出现了头晕、视物重影的情况，甚至有人眼睛刺痛、角膜受损。",
+      "summary": "中新网北京12月3日电 (记者 张蔚然)中国外交部发言人毛宁3日主持例行记者会。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/life/2026/12-02/10741275.shtml",
-      "publishedAt": "2026-12-02T05:21:22.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742003.shtml",
+      "publishedAt": "2026-12-03T07:26:39.000Z",
       "tags": [
         "国内",
         "社会",
@@ -230,14 +230,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/fz/2026/12-02/10741274.shtml",
-      "title": "术前风险告知“走过场”，术后构成九级伤残 医美机构被判赔偿十四万元",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10741999.shtml",
+      "title": "“天路”二十年：不同民族乘务员的坚守与接力",
       "category": "综合",
-      "summary": "□ 本报记者 潘从武",
+      "summary": "中新网拉萨12月3日电 题：“天路”二十年：不同民族乘务员的坚守与接力",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741274.shtml",
-      "publishedAt": "2026-12-02T05:20:36.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741999.shtml",
+      "publishedAt": "2026-12-03T07:26:09.000Z",
       "tags": [
         "国内",
         "社会",
@@ -248,14 +248,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-02/10741268.shtml",
-      "title": "外媒：萨伊契奇获候选人提名，将参加塞尔维亚总统选举",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10741989.shtml",
+      "title": "前10月规上电子信息制造业营收同比增长21.4%",
       "category": "综合",
-      "summary": "中新网12月2日电 据美联社报道，当地时间1日，塞尔维亚学生团体推动的“学生名单-学生获胜”正式推举拉多米尔·萨伊契奇为候选人，将参加定于12月27日举行的总统选举。",
+      "summary": "中新网12月3日电 据“工信微报”微信公众号消息，2026年1—10月，我国电子信息制造业生产保持较快增长，出口延续增长态势，效益高位趋稳向好，投资增速持续加快，行业整体发展态势良好。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741268.shtml",
-      "publishedAt": "2026-12-02T05:20:16.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741989.shtml",
+      "publishedAt": "2026-12-03T07:25:47.000Z",
       "tags": [
         "国内",
         "社会",
@@ -266,14 +266,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/fz/2026/12-02/10741273.shtml",
-      "title": "个人信息明码标价 居民楼里藏着个人信息咨询“生意”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10742002.shtml",
+      "title": "十多年迭代培育 “神九”咖啡种苗繁育至第五代",
       "category": "综合",
-      "summary": "□ 本报记者 王春",
+      "summary": "在云南普洱市思茅区，曾经遨游太空的咖啡种质正在庄园试验基地扎根生长。2012年搭乘神舟九号完成太空育种试验的云南小粒咖啡种苗，经过十多年的迭代培育，现已繁育到了第五代。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741273.shtml",
-      "publishedAt": "2026-12-02T05:15:25.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742002.shtml",
+      "publishedAt": "2026-12-03T07:22:22.000Z",
       "tags": [
         "国内",
         "社会",
@@ -284,14 +284,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-http://www.chinanews.com.cn/sh/shipin/2026/12-02/news1076582.shtml",
-      "title": "“侨界新生代”营员街头偶遇AI交警 多国语言无缝切换 街头秒变“国际窗口”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-03/10742001.shtml",
+      "title": "外交部：对于美国对华出口芯片管制的立场是一贯的",
       "category": "综合",
-      "summary": "",
+      "summary": "中新网北京12月3日电 (记者 张蔚然)中国外交部发言人毛宁3日主持例行记者会。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-02/news1076582.shtml",
-      "publishedAt": "2026-12-02T05:11:33.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742001.shtml",
+      "publishedAt": "2026-12-03T07:21:48.000Z",
       "tags": [
         "国内",
         "社会",
@@ -302,14 +302,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-02/10741269.shtml",
-      "title": "为他们打通职称申报“最后一公里”，意义何在？",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-03/10742000.shtml",
+      "title": "外交部介绍金正恩访华情况：愿推动两国关系迈向更高水平",
       "category": "综合",
-      "summary": "黄洪涛",
+      "summary": "中新网北京12月3日电 (记者 张蔚然)中国外交部发言人毛宁3日主持例行记者会。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741269.shtml",
-      "publishedAt": "2026-12-02T05:09:09.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742000.shtml",
+      "publishedAt": "2026-12-03T07:19:50.000Z",
       "tags": [
         "国内",
         "社会",
@@ -320,14 +320,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-02/10741263.shtml",
-      "title": "国家体育总局：着力推动“三大球”改革振兴",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-03/10741998.shtml",
+      "title": "外交部：日方应当深刻反思纠错，立即停止一切侵权挑衅举动",
       "category": "综合",
-      "summary": "中新网12月2日电 据国家体育总局网站消息，近日，国家体育总局印发《关于改革完善竞技体育管理体制和运行机制的意见》(以下简称《意见》)。《意见》指出，着力推动“三大球”改革振兴。分类推进足球、篮球、排球管理体制机制改革。加强“三大球”各级国家队建设，强化思想政治教育、日常管理和作风培养，建立“三大球”优秀运动员国际化培养机制。积极调动社会力量参与“三大球”发",
+      "summary": "12月3日，外交部发言人毛宁主持例行记者会。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741263.shtml",
-      "publishedAt": "2026-12-02T05:00:02.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741998.shtml",
+      "publishedAt": "2026-12-03T07:18:58.000Z",
       "tags": [
         "国内",
         "社会",
@@ -338,14 +338,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741267.shtml",
-      "title": "国台办回应尊重台湾人民选择言论",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10741994.shtml",
+      "title": "几人小团队数天就能复刻 平替软件真能轻松“平替”吗？",
       "category": "综合",
-      "summary": "中新网12月2日电 12月2日，国务院台办举行例行新闻发布会。有记者问，对于国台办回应台湾地区“九合一”选举结果表示，将继续坚持一个中国原则和“九二共识”，深化两岸交流合作，陆委会称，呼吁大陆尊重台湾民主体制及台湾人民选择，“与台民选合法政府在不设前提、对等尊严原则下，开展交流合作、对话沟通，务实处理分歧，方有助于两岸关系正向发展”。请问对此有何评论？",
+      "summary": "几人小团队数天内就能复刻出“同款”专业软件",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741267.shtml",
-      "publishedAt": "2026-12-02T04:57:24.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741994.shtml",
+      "publishedAt": "2026-12-03T07:11:52.000Z",
       "tags": [
         "国内",
         "社会",
@@ -356,14 +356,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741260.shtml",
-      "title": "台民众盼参与载人航天 国台办表示“期待共圆梦想”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10741965.shtml",
+      "title": "显微镜揭示催化剂纳米颗粒藏着一个动态世界",
       "category": "综合",
-      "summary": "中新社北京12月2日电 (记者 陈建新 徐雪莹)中外航天员近日联手叩问苍穹后，有台湾民众期盼参与大陆载人航天工程，国务院台办发言人朱凤莲12月2日回应，期待两岸同胞一起摘星揽月，探索浩瀚宇宙，共圆航天梦想。",
+      "summary": "会迁移、生长，还会给自己“穿外衣”——显微镜揭示催化剂纳米颗粒藏着一个动态世界",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741260.shtml",
-      "publishedAt": "2026-12-02T04:53:28.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741965.shtml",
+      "publishedAt": "2026-12-03T07:10:20.000Z",
       "tags": [
         "国内",
         "社会",
@@ -374,14 +374,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-02/10741257.shtml",
-      "title": "黎巴嫩内阁将涉真主党案移交司法委员会引真主党支持者抗议",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10741990.shtml",
+      "title": "A股收评：震荡日，超3500只个股飘红，三大指数集体收跌",
       "category": "综合",
-      "summary": "中新社北京12月2日电 贝鲁特消息：黎巴嫩内阁当地时间1日决定将一起涉及黎真主党的爆炸物运输案移交司法委员会审理，此举引发真主党支持者抗议。多家外媒称，一名黎巴嫩士兵在抗议活动中死亡。",
+      "summary": "A股收评：震荡日，超3500只个股飘红，三大指数集体收跌；半导体领跌，物理AI、稀土概念下挫；化工、贵金属、软件上涨，网络安全股大涨",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741257.shtml",
-      "publishedAt": "2026-12-02T04:53:16.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741990.shtml",
+      "publishedAt": "2026-12-03T07:10:02.000Z",
       "tags": [
         "国内",
         "社会",
@@ -392,14 +392,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-02/10741250.shtml",
-      "title": "一艘移民船在毛里塔尼亚海岸附近倾覆 致上百人死亡",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10741956.shtml",
+      "title": "世界首台252千伏数字绿色组合电器成套装备投运",
       "category": "综合",
-      "summary": "中新社北京12月2日电 努瓦克肖特消息：当地时间12月1日，一艘载有数百名移民的船只在毛里塔尼亚海岸附近倾覆，造成至少100人死亡。",
+      "summary": "科技日报讯 (记者叶青)记者从南网科研院获悉，近日，世界首台252千伏数字绿色气体绝缘组合电器(GIS)成套装备在广西电网南宁供电局正式投入带电运行。该成果的投运标志着我国在高压开关装备的绿色低碳与数字智能融合赛道实现了重要突破，也为全球输变电装备低碳升级提供了可落地的中国工程方案。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741250.shtml",
-      "publishedAt": "2026-12-02T04:52:28.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741956.shtml",
+      "publishedAt": "2026-12-03T07:08:34.000Z",
       "tags": [
         "国内",
         "社会",
@@ -410,14 +410,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741259.shtml",
-      "title": "中国官方：依法加强对查封、扣押、冻结等强制措施监督",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-03/10741951.shtml",
+      "title": "我科研团队利用脑机接口精准治疗难治性抑郁症",
       "category": "综合",
-      "summary": "中新社北京12月2日电 (记者 张素 郭超凯)中国最高人民检察院、公安部2日联合公开发布司法意见，旨在依法加强对查封、扣押、冻结等强制措施监督，进一步强化产权执法司法保护。",
+      "summary": "科技日报讯 (记者江耘)近日，浙江大学计算机学院与双脑中心脑机接口团队联合多家医疗机构、科研及产业单位，发布侵入式脑机接口系统DeepAxtiv，为难治性抑郁症患者带来新的治疗方法。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741259.shtml",
-      "publishedAt": "2026-12-02T04:52:20.000Z",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741951.shtml",
+      "publishedAt": "2026-12-03T07:07:28.000Z",
       "tags": [
         "国内",
         "社会",
@@ -428,14 +428,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/12-02/10741258.shtml",
-      "title": "（侨乡新貌）侨乡莆田竞逐匹克球新蓝海",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-03/10741984.shtml",
+      "title": "西藏自治区人民政府驻成都办事处主任权正秋接受审查调查",
       "category": "综合",
-      "summary": "中新社福建莆田12月2日电 (叶秋云)一颗直径约7.4厘米、带孔洞的塑料空心球，正在福建莆田“叩开”产业新赛道。从发布《匹克球运动鞋》团体标准，到本土品牌产品远销100多个国家和地区，莆田依托鞋服产业根基，在匹克球装备领域快速起势。",
+      "summary": "中新网12月3日电 据西藏自治区纪委监委消息：西藏自治区人民政府驻成都办事处党组副书记、主任权正秋涉嫌严重违纪违法，目前正接受西藏自治区纪委监委纪律审查和监察调查。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741258.shtml",
-      "publishedAt": "2026-12-02T04:51:52.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741984.shtml",
+      "publishedAt": "2026-12-03T07:06:56.000Z",
       "tags": [
         "国内",
         "社会",
@@ -446,14 +446,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-02/10741245.shtml",
-      "title": "萨尔瓦多法院集中审判563名黑帮头目",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-03/10741983.shtml",
+      "title": "“升糖慢”成食品促销噱头 低GI食品何时告别“自说自话”",
       "category": "综合",
-      "summary": "中新社北京12月2日电 圣萨尔瓦多消息：萨尔瓦多第五反有组织犯罪法庭当地时间1日启动针对563名黑帮头目的大规模审判。这些头目主要来自黑帮巴里奥18(Barrio18)下属的“南方派”(Sure#241;os)和“革命派”(Revolucionarios)两大派系。",
+      "summary": "随着全民控糖意识提升 “升糖慢”成食品促销噱头",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741245.shtml",
-      "publishedAt": "2026-12-02T04:51:34.000Z",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741983.shtml",
+      "publishedAt": "2026-12-03T07:04:29.000Z",
       "tags": [
         "国内",
         "社会",
@@ -464,14 +464,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741255.shtml",
-      "title": "第一批重要水利遗产名单公布 都江堰等36项水利遗产入选",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-03/10741946.shtml",
+      "title": "国内首例汉语双靶点脑机接口临床试验成功",
       "category": "综合",
-      "summary": "中新网12月2日电 据中国水利微信公众号消息，12月1日，水利部公布第一批重要水利遗产名单，都江堰、芍陂、吐鲁番坎儿井等36项水利遗产入选。",
+      "summary": "科技日报讯 (李亚丽 记者王春)对渐冻症患者李女士而言，说话曾是奢望；如今，我国自主研发的汉语双靶点脑机接口系统，让她重新“说”了出来。记者从复旦大学日前举行的成果发布会上获悉，复旦大学附属华山医院、复旦大学现代语言学研究院等团队，联合中国科学院脑科学与智能技术卓越创新中心、阶梯医疗、上海科技大学等团队，自主研发了“汉语双靶点脑机接口系统”，并于9月在上海开",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741255.shtml",
-      "publishedAt": "2026-12-02T04:51:00.000Z",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741946.shtml",
+      "publishedAt": "2026-12-03T07:01:47.000Z",
       "tags": [
         "国内",
         "社会",
@@ -482,14 +482,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-02/10741265.shtml",
-      "title": "美媒：黄仁勋接受约12小时闭门质询 再次致歉",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10741978.shtml",
+      "title": "从祖辈炕头到少年课堂：灵台留住黄土高原“老花样”",
       "category": "综合",
-      "summary": "中新网12月2日电 据美联社报道，当地时间12月1日，英伟达首席执行官黄仁勋在美国国会山结束了一场长达约12小时的闭门质询。",
+      "summary": "中新网兰州12月3日电 (魏屹)冬日里，甘肃省平凉市灵台县城南小学“宸雪”非遗剪纸工坊里，周雪艳把一张红纸折了两折，剪刀尖抵上去，腕子一转，纸屑簌簌落下。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741265.shtml",
-      "publishedAt": "2026-12-02T04:50:22.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741978.shtml",
+      "publishedAt": "2026-12-03T07:01:31.000Z",
       "tags": [
         "国内",
         "社会",
@@ -500,7 +500,359 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad#0",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-03/10741975.shtml",
+      "title": "亚洲开发银行批准5220万美元贷款支持柬埔寨医疗服务",
+      "category": "综合",
+      "summary": "中新网金边12月3日电(张堰林 杨强)亚洲开发银行当地时间2日发布消息称，亚行已批准一笔5220万美元的优惠贷款，资金用于柬埔寨“韧性卫生基础设施项目”，支持该国在六个省份扩大包容、可靠且优质的医院服务。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741975.shtml",
+      "publishedAt": "2026-12-03T07:01:19.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-03/10741977.shtml",
+      "title": "产业链凭何在县域落地生根 湖南南县“把门槛拆成台阶”",
+      "category": "综合",
+      "summary": "中新网益阳12月3日电 (付敬懿 宋梅)12月3日，湖南南县高新技术产业开发区捷创新材产业园内一派繁忙景象。新厂房里，工人正有序吊装全新注塑机；马路对面的老厂区，机器依旧轰鸣运转。一墙之隔，新旧厂区灯火相继点亮，见证着深圳捷创集团南县分公司八年蝶变。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741977.shtml",
+      "publishedAt": "2026-12-03T07:00:25.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-03/10741974.shtml",
+      "title": "前10月规上电子信息制造业营收同比增长21.4%",
+      "category": "综合",
+      "summary": "2026年1—10月，我国电子信息制造业生产保持较快增长，出口延续增长态势，效益高位趋稳向好，投资增速持续加快，行业整体发展态势良好。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741974.shtml",
+      "publishedAt": "2026-12-03T06:59:51.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-03/10741938.shtml",
+      "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年",
+      "category": "综合",
+      "summary": "中新社首尔12月3日电(记者 金旭)韩国大法院(最高法院)3日就韩国前总统尹锡悦妻子金建希涉嫌“卖官鬻爵”案作出终审判决，金建希被判处有期徒刑5年。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741938.shtml",
+      "publishedAt": "2026-12-03T06:59:29.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad#0",
+      "title": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
+      "category": "国际",
+      "summary": "烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T04:56:56.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad#0",
+      "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
+      "category": "国际",
+      "summary": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T04:41:13.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad#0",
+      "title": "黃仁勳將公開作證 美國議員稱其證詞與英偉達首席律師不一致",
+      "category": "国际",
+      "summary": "黃仁勳預計周四再接受美國國會議員質詢，而這次將是一場向公眾開放並進行網絡直播的聽證會。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T04:13:37.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad#0",
+      "title": "中餐獲聯合國教科文組織非物質文化遺產地位",
+      "category": "国际",
+      "summary": "蘭州牛肉麵、腐乳和饅頭的製作技藝均是中國此次申報內容的一部分。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T04:06:42.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/post/119957",
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "category": "科技",
+      "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/post/119957",
+      "publishedAt": "2026-12-03T04:01:31.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad#0",
+      "title": "朝鮮官媒：金正恩訪問中國天津",
+      "category": "国际",
+      "summary": "據朝中社，金正恩參觀了天津城市規劃展覽館，聽取有關城市布局及長遠發展項目的介紹，其後到訪天津古文化街。相關照片爆光。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T02:55:47.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/post/119930",
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "category": "科技",
+      "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/post/119930",
+      "publishedAt": "2026-12-02T23:35:33.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad#2",
+      "title": "BBC記者如何跟隨普京報導中美俄峰會",
+      "category": "国际",
+      "summary": "中美俄領導人的歷史性峰會究竟只是一次象徵性的合照機會，還是三人正計劃重新塑造當今的世界秩序？BBC俄羅斯編輯史蒂夫·羅森伯格跟隨普京來到深圳，向他提出這個問題，並記錄下這段旅程。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-02T14:12:03.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143295",
+      "title": "西非再现海难，100余人遇难",
+      "category": "国际",
+      "summary": "一艘载有移民的船只从西非海岸启航，试图沿全球最危险的移民路线之一前往加那利群岛，途中发生又一起海难，据信造成100余人遇难。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143295",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143294",
+      "title": "也门冲突升级加剧人道主义危机 联合国呼吁紧急增加援助资金",
+      "category": "国际",
+      "summary": "联合国秘书长也门问题特使格伦德贝里和人道主义事务助理秘书长兼紧急救济副协调员亚希亚周三在向安理会通报也门局势时警告称，也门冲突持续升级，人道主义危机进一步恶化。目前，超过2200万人亟需人道主义援助和保护，超过1800万人面临严重粮食不安全。他们呼吁冲突各方保护平民、确保人道主义援助畅通，并敦促国际社会紧急增加资金支持。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143294",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143293",
+      "title": "古特雷斯警告非洲之角饥饿威胁加剧 呼吁国际社会紧急采取行动",
+      "category": "国际",
+      "summary": "联合国秘书长古特雷斯周三在纽约总部举行的记者会上警告称，非洲之角饥饿威胁日益加剧，索马里、南苏丹和苏丹数百万人正因饥饿和营养不良而濒临绝境。他呼吁国际社会在资金、人道主义准入与保护、加强粮食体系韧性三个方面采取行动，防止饥荒发生。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143293",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143292",
+      "title": "过去25年全球农业产量增长62% 但生产率增速降至60年来最低水平",
+      "category": "国际",
+      "summary": "联合国粮食及农业组织周三发布的《2026年世界粮食与农业状况》报告显示，2000年至2024年间，全球农业产量增长了62%，土地使用量减少了2%；粮食和农业贸易额增长了五倍，达到约2万亿美元。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143292",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad#1",
+      "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
+      "category": "国际",
+      "summary": "面對黨內逼退聲浪，國民黨主席鄭麗文首度為地方選舉失利致歉，但未提辭職。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-02T09:47:00.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/post/119918",
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "category": "科技",
+      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/post/119918",
+      "publishedAt": "2026-12-02T09:31:00.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad#1",
+      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+      "category": "国际",
+      "summary": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-02T07:11:23.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/post/84574",
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "category": "科技",
+      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/post/84574",
+      "publishedAt": "2026-12-02T06:55:00.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad#1",
       "title": "輝達黃仁勳美國國會作證：不認為曾向黃樂洩漏感資訊",
       "category": "国际",
       "summary": "Nvidia黃仁勳在國會山莊接受委員質詢。他不認為自己向黃樂提供過敏感資訊，並承認在個人生活方面犯下的錯誤。特朗普（川普）稱其聲明誠實。",
@@ -513,78 +865,6 @@
         "商业",
         "科技",
         "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741264.shtml",
-      "title": "国台办回应日媒询问“九合一”选举结果",
-      "category": "综合",
-      "summary": "中新网12月2日电 12月2日，国务院台办举行例行新闻发布会。有日本记者问，四年前，台湾“九合一”选举后，国台办表示，选举结果反映了岛内主流民意。请问国台办是否认为此次“九合一”选举结果反映了岛内主流民意？",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741264.shtml",
-      "publishedAt": "2026-12-02T04:48:32.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741261.shtml",
-      "title": "云南元阳“4·30”较大道路交通事故调查报告发布",
-      "category": "综合",
-      "summary": "云南省应急管理厅12月1日公布《红河元阳“4·30”较大道路交通事故调查报告》。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741261.shtml",
-      "publishedAt": "2026-12-02T04:45:38.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-02/10741262.shtml",
-      "title": "张耀光同志逝世",
-      "category": "综合",
-      "summary": "新华社北京12月2日电 中央办公厅秘书局原干部、原胡耀邦同志处机要秘书张耀光同志(副部长级)，因病于2026年11月25日在北京逝世，享年99岁。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741262.shtml",
-      "publishedAt": "2026-12-02T04:42:52.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml",
-      "title": "495万个智能体“上岗” AI开始自己干活了",
-      "category": "综合",
-      "summary": "课堂上，学生一句话，智能体把唐诗变成画面；地铁大屏前，智能体比对设备数据和监控视频，自己判断故障；工厂里，一位AI“老师傅”跟着产品出海，在120多个国家随时响应售后。这些过去要教师、运维人员、资深专家完成的工作，如今正由智能体独立接手。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml",
-      "publishedAt": "2026-12-02T04:32:29.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
       ],
       "hot": false
     },
@@ -607,7 +887,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad#1",
       "title": "股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富",
       "category": "国际",
       "summary": "這位被譽為「奧馬哈聖賢」的美國慈善家敦促其他億萬富翁捐出他們的大部分財富。",
@@ -624,7 +904,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad#1",
       "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
       "category": "国际",
       "summary": "據中國央視報道，朝鮮（北韓）領導人金正恩與中國國家主席習近平在北京舉行的雙邊會談已經結束。對於這次訪華，目前我們都知道什麼？",
@@ -632,23 +912,6 @@
       "sourceId": "bbc-zh",
       "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-02T01:55:12.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad#0",
-      "title": "「心流」為何是幸福的關鍵？要如何進入狀態？",
-      "category": "国际",
-      "summary": "那些能夠達到這種高度專注狀態的人，往往會擁有更強的幸福感，憂鬱程度也會降低。但要達到這種難以捉摸的心境，其實並不神祕。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T01:21:19.000Z",
       "tags": [
         "国际",
         "商业",
@@ -672,6 +935,42 @@
         "工具",
         "职场",
         "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143290",
+      "title": "【专题报道】从美食节到世界非遗：联合国体味“舌尖上的中国”",
+      "category": "国际",
+      "summary": "2026年12月1日，在福建厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入教科文组织人类非物质文化遗产代表作名录。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143290",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143291",
+      "title": "粮农组织：全球近三分之一人口无力负担健康饮食",
+      "category": "国际",
+      "summary": "联合国粮食及农业组织周二发布的一份报告指出，全球估计有26.9亿人、近三分之一的世界人口无力负担健康饮食。2018年至2024年间，仅有三分之一的6至23个月大儿童达到最低膳食多样性标准。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143291",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -730,23 +1029,6 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad#2",
-      "title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
-      "category": "国际",
-      "summary": "黃仁勳將面對民主、共和兩黨議員的嚴厲質詢。這場風波也使美國總統特朗普面臨政治上的棘手局面。他此前曾親自介入，推動黃仁勳重返輝達領導層。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-01T09:41:38.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
       "id": "sspai-https://sspai.com/post/119862",
       "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
       "category": "科技",
@@ -765,7 +1047,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad#1",
       "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
       "category": "国际",
       "summary": "短短幾年內，Nvidia這家晶片製造商已發展成為全球最重要的科技公司之一。 BBC 對其驚人的崛起歷程進行了深入剖析。",
@@ -800,7 +1082,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad#2",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad#1",
       "title": "「我還是個孩子，他們強迫我和男人睡覺」：印尼島女孩被迫生育並淪為「奴隸」",
       "category": "国际",
       "summary": "印尼松巴島上的許多居民由於古老的信仰體係而遭受可怕的虐待，這種信仰體系意味著有些人被當作富人的財產。",
@@ -817,7 +1099,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad#2",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad#1",
       "title": "西班牙右翼上台對歐洲意味著什麼？",
       "category": "国际",
       "summary": "西班牙的選舉是一系列可能重塑歐洲大陸的選舉之一，如果其他地方的選民效法西班牙的做法，支持右翼政黨，那麼這些選舉將產生深遠的影響。",
@@ -852,25 +1134,7 @@
       "hot": false
     },
     {
-      "id": "sspai-https://sspai.com/post/119840",
-      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
-      "category": "科技",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/post/119840",
-      "publishedAt": "2026-12-01T00:21:28.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad#2",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad#5",
       "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
       "category": "国际",
       "summary": "朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。",
@@ -878,23 +1142,6 @@
       "sourceId": "bbc-zh",
       "url": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-01T00:07:55.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad#2",
-      "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
-      "category": "国际",
-      "summary": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T14:55:33.000Z",
       "tags": [
         "国际",
         "商业",
@@ -1030,23 +1277,6 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad#1",
-      "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
-      "category": "国际",
-      "summary": "有學者向BBC中文表示，這次在地方選舉很少討論核電議題下，公投同意票仍創下歷次「核電公投」新高，反映民眾對重啟核能有高度共識，當中包括部分民進黨支持者。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T09:48:00.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
       "id": "sspai-https://sspai.com/post/119811",
       "title": "派评 | 近期值得关注的 App",
       "category": "科技",
@@ -1065,95 +1295,7 @@
       "hot": false
     },
     {
-      "id": "sspai-https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-      "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
-      "category": "科技",
-      "summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-      "publishedAt": "2026-11-30T09:30:26.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad#2",
-      "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
-      "category": "国际",
-      "summary": "西班牙大選右翼政黨人民黨奪132席，與極右翼Vox合計184席過半，終結首相桑切斯執政八年。投票率逾78%創高。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T09:29:55.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad#2",
-      "title": "金正恩將訪華，中方首次定性為「國事訪問」",
-      "category": "国际",
-      "summary": "國事訪問是指國家元首應他國元首邀請進行的訪問，接待規格最高，一般都會舉行隆重的歡迎儀式，包括奏兩國國歌、檢閱儀仗隊、鳴放21響禮炮等。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T08:20:13.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119669",
-      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
-      "category": "科技",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/post/119669",
-      "publishedAt": "2026-11-30T06:57:52.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119533",
-      "title": "思维导图：要自己「画」，不要「读」别人的",
-      "category": "科技",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/post/119533",
-      "publishedAt": "2026-11-30T03:13:36.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad#3",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad#2",
       "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
       "category": "国际",
       "summary": "台灣「九合一」地方選舉落幕，國民黨守住雙北，民進黨則擴大地方執政版圖。選後有人歡慶、有人失望，學者認為藍綠各有斬獲，而蔣萬安、沈伯洋等新生代政治人物的表現，也為2028年總統大選增添變數。",
@@ -1188,58 +1330,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad#1",
-      "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
-      "category": "国际",
-      "summary": "台灣開票夜反覆唱出十六字全名。「王妃天崩開局穿越整頓霸凌者佀廣洋」在桃園一選區何以拿下最高票。尋找她及其他素人參政的小商人又是誰？為何二戰二勝？",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T10:46:38.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad#1",
-      "title": "選後分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
-      "category": "国际",
-      "summary": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T10:39:13.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad#2",
-      "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
-      "category": "国际",
-      "summary": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T03:22:09.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad#3",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad#2",
       "title": "台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長",
       "category": "国际",
       "summary": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
@@ -1270,23 +1361,6 @@
         "教育",
         "健康",
         "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad#1",
-      "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
-      "category": "国际",
-      "summary": "台灣1965萬選民將票選縣市長、地方議員、鄉鎮村里長等將近1.11萬名公職人員，同時公投決定日後能源政策。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
       ],
       "hot": false
     },
@@ -1398,7 +1472,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad#4",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad#3",
       "title": "押注英偉達發展AI，亞洲在黃仁勳復職後前景如何？",
       "category": "国际",
       "summary": "黃仁勳戲劇性地重返英偉達執行長職位，引發亞洲股市劇烈波動，也暴露出區內經濟體高度依賴AI產業及英偉達所帶來的風險。",
@@ -1415,14 +1489,14 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6jre1yvd308o/trad#3",
-      "title": "官方未辦宏福苑大火週年悼念，港人如何紀念傷痛？",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad#5",
+      "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
       "category": "国际",
-      "summary": "大火一週年，官方未辦悼念活動，港人哀思未減。民眾前往火場附近的公園悼念，他們獻花、流淚、默站。人潮從日間持續到晚上，現場化作一片花海。",
+      "summary": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
       "source": "BBC 中文",
       "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/c6jre1yvd308o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-26T17:39:03.000Z",
+      "url": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-27T03:35:06.000Z",
       "tags": [
         "国际",
         "商业",
@@ -1467,7 +1541,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad#5",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad#4",
       "title": "宏福苑大火一周年：居民受壓、媒體噤聲，為何悼念變得小心翼翼？",
       "category": "国际",
       "summary": "宏福苑大火一周年前夕，港府官員稱「政府絕對容許」合法活動，但有遺屬表示悼念活動受壓，也有新聞工作者向BBC中文透露，相關周年報導在製作完成後突然「被抽起」。",
@@ -1484,7 +1558,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad#5",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad#4",
       "title": "白紙運動四年之後，上海青年公共空間去哪兒了？",
       "category": "国际",
       "summary": "白紙運動四年後，BBC中文對話多位上海酒吧、咖啡店老闆和昔日常客、白紙運動親歷者，在他們眼裡，青年空間是如何在四年裡逐漸消失的。",
@@ -1609,25 +1683,7 @@
       "hot": false
     },
     {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143199",
-      "title": "【专题报道】电力转型不能止步于发电：三国经验揭示全球清洁能源转型中构筑电网挑战",
-      "category": "国际",
-      "summary": "随着全球太阳能和风能装机容量持续增长，如何将清洁电力可靠、高效地输送到家庭、企业和工业设施，正成为能源转型面临的关键挑战。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143199",
-      "publishedAt": "2026-11-25T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad#3",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad#2",
       "title": "上海市委書記陳吉寧被查 中共高層明日之星意外隕落",
       "category": "国际",
       "summary": "中國宣佈上海市委書記陳吉寧因「涉嫌嚴重違紀違法」，正接受當局的調查。這名此前仕途光明的官員原本有望進入政治局常委會，甚至可能成為總理接班人。",
@@ -1644,7 +1700,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad#5",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad#4",
       "title": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案",
       "category": "国际",
       "summary": "對許多家庭來說，道歉只是「最低消費」，他們仍在等一個完整的答案。BBC中文接觸了多位遇難者家屬，記錄他們怎樣度過這一年。",
@@ -1661,7 +1717,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad#3",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad#2",
       "title": "香港宏福苑大火一週年：災後餘生，家在何方？",
       "category": "国际",
       "summary": "香港宏福苑大火一周年，BBC中文紀錄多位難屬如何走過災後一年。這場香港數十年以最致命災難奪去168條性命，1984戶失去家園，包括喪失丈夫與爸爸的Christy一家與父母雙亡的蘇先生。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡。調查結論公布後，官員辭職，數十人被捕或起訴。但對許多仍在傷痛中家庭來說，一切遠遠未及完結。",
@@ -1695,97 +1751,24 @@
       "hot": false
     },
     {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143262",
-      "title": "美国华盛顿州报告3例人感染H5N1禽流感病例 其中1人死亡",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad#4",
+      "title": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
       "category": "国际",
-      "summary": "世界卫生组织周二发布疫情通报称，美国华盛顿州报告3例经实验室确诊的甲型H5N1禽流感病毒人类感染病例，其中包括1例死亡病例。这是全球首例因接触受感染奶牛或相关受污染环境而导致的死亡病例。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143262",
-      "publishedAt": "2026-11-24T12:00:00.000Z",
+      "summary": "陳吉寧落馬的時點尤其敏感：距離二十一大換屆不到一年，他本是外界觀察下屆常委佈局的關鍵人物，被查前僅僅六天仍在公開調研。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-24T14:54:54.000Z",
       "tags": [
         "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
+        "商业",
+        "科技",
+        "社会"
       ],
       "hot": false
     },
     {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143261",
-      "title": "世卫组织总干事谭德塞访问古巴 宣布提供200万美元疫苗支持及医疗设备",
-      "category": "国际",
-      "summary": "世界卫生组织总干事谭德塞周二在对古巴进行正式访问期间宣布提供200万美元，用于加强古巴国家免疫工作，并向当地医疗机构提供必要的医疗设备。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143261",
-      "publishedAt": "2026-11-24T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143260",
-      "title": "哥伦比亚和平协议签署十周年 古特雷斯呼吁加快落实关键进程",
-      "category": "国际",
-      "summary": "联合国秘书长古特雷斯周二通过发言人发表声明，在哥伦比亚政府与前哥伦比亚革命武装力量-人民军签署《最终和平协议》十周年之际，对协议框架下为哥伦比亚人民开辟更加和平、包容和安全的未来所取得的成就表示深切赞赏。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143260",
-      "publishedAt": "2026-11-24T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143259",
-      "title": "纪念消除对妇女暴力行为国际日 联合国呼吁加强司法保护并追究施暴者责任",
-      "category": "国际",
-      "summary": "联合国周二举行“消除对妇女暴力行为国际日”官方纪念活动。联合国常务副秘书长阿明娜·穆罕默德在活动上表示，尽管国际社会在终结针对妇女和女童的暴力行为方面取得进展，但仍有许多承诺尚未兑现。她呼吁各国加强司法保护，确保幸存者获得保护和救济，并追究施暴者的责任。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143259",
-      "publishedAt": "2026-11-24T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143258",
-      "title": "安理会聚焦人工智能军事应用 古特雷斯和红十字国际委员会呼吁加强国际规范",
-      "category": "国际",
-      "summary": "联合国秘书长古特雷斯周二在安理会关于“技术快速变革时代下的冲突解决”高级别公开辩论会上警告称，人工智能正在进入战场，并带来自主武器、虚假信息和技术竞争等一系列和平与安全风险。他强调，人类必须始终掌握涉及生死的决策权，不能允许人工智能成为规避问责的借口，并呼吁紧急启动谈判，制定关于致命自主武器系统的具有法律约束力的文书。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143258",
-      "publishedAt": "2026-11-24T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad#4",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad#3",
       "title": "APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利",
       "category": "国际",
       "summary": "週四美國、中國和俄羅斯領導人的會晤將為普京（普丁）提供一個重要的舞台——但這並不會讓他離贏得烏克蘭戰爭更近一步。",
@@ -1802,7 +1785,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c38x04eppnpdo/trad#4",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c38x04eppnpdo/trad#3",
       "title": "中美俄元首峰會：從烏克蘭、伊朗、和平宣言到承諾核對話",
       "category": "国际",
       "summary": "會後發表的中俄美元首和平宣言顯示，三國領導人承諾就「減少核風險、防止核擴散」展開對話，並就聯合國改革、能源穩定和國際刑事法院管轄權等議題達成四點共識。",
@@ -1819,7 +1802,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad#4",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad#3",
       "title": "中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？",
       "category": "国际",
       "summary": "「他們能坐下來，就說明這個世界還沒有到第一次或第二次世界大戰那個狀況。」香港科技大學榮休教授丁學良對BBC說。",
@@ -1955,6 +1938,23 @@
       "hot": false
     },
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad#4",
+      "title": "「台灣乾爹」光環崩塌：黃仁勳事件如何震動產業、政治與社會？",
+      "category": "国际",
+      "summary": "黃仁勳光速跌落神壇的事件，讓台灣社會對他的崇拜、政治對他的政績綁定，以及產業對他個人的依賴重新校準。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-13T09:51:11.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
       "id": "who-zh-urn:uuid:10b9df94-17cb-49b7-a061-dfe0fee03b66",
       "title": "冲突与疾病疫情加剧了刚果民主共和国的饥饿危机，预计面临突发重度粮食不安全的人数将创历史新高",
       "category": "健康",
@@ -1989,7 +1989,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad#4",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad#3",
       "title": "中美能源大戰如何影響你的帳單？",
       "category": "国际",
       "summary": "中美之間的博弈可能會對能源成本產生重大影響，但誰會最終獲勝？",

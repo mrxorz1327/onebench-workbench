@@ -5,6 +5,34 @@
   "title": "少数派",
   "items": [
     {
+      "id": "sspai-https://sspai.com/post/119957",
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "meta": "少数派 · 2026/12/3",
+      "url": "https://sspai.com/post/119957",
+      "publishedAt": "2026-12-03T04:01:31.000Z"
+    },
+    {
+      "id": "sspai-https://sspai.com/post/119930",
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "meta": "少数派 · 2026/12/2",
+      "url": "https://sspai.com/post/119930",
+      "publishedAt": "2026-12-02T23:35:33.000Z"
+    },
+    {
+      "id": "sspai-https://sspai.com/post/119918",
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "meta": "少数派 · 2026/12/2",
+      "url": "https://sspai.com/post/119918",
+      "publishedAt": "2026-12-02T09:31:00.000Z"
+    },
+    {
+      "id": "sspai-https://sspai.com/post/84574",
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "meta": "少数派 · 2026/12/2",
+      "url": "https://sspai.com/post/84574",
+      "publishedAt": "2026-12-02T06:55:00.000Z"
+    },
+    {
       "id": "sspai-https://sspai.com/post/119867",
       "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
       "meta": "少数派 · 2026/12/2",
@@ -40,41 +68,13 @@
       "publishedAt": "2026-12-01T02:58:45.000Z"
     },
     {
-      "id": "sspai-https://sspai.com/post/119840",
-      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
-      "meta": "少数派 · 2026/12/1",
-      "url": "https://sspai.com/post/119840",
-      "publishedAt": "2026-12-01T00:21:28.000Z"
-    },
-    {
       "id": "sspai-https://sspai.com/post/119811",
       "title": "派评 | 近期值得关注的 App",
       "meta": "少数派 · 2026/11/30",
       "url": "https://sspai.com/post/119811",
       "publishedAt": "2026-11-30T09:47:40.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-      "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
-      "meta": "少数派 · 2026/11/30",
-      "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
-      "publishedAt": "2026-11-30T09:30:26.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119669",
-      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
-      "meta": "少数派 · 2026/11/30",
-      "url": "https://sspai.com/post/119669",
-      "publishedAt": "2026-11-30T06:57:52.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119533",
-      "title": "思维导图：要自己「画」，不要「读」别人的",
-      "meta": "少数派 · 2026/11/30",
-      "url": "https://sspai.com/post/119533",
-      "publishedAt": "2026-11-30T03:13:36.000Z"
     }
   ],
-  "updatedAt": "2026-12-02T05:53:03.256Z",
+  "updatedAt": "2026-12-03T07:45:53.164Z",
   "provider": "OneBench 公共资讯快照"
 }
