@@ -5,6 +5,27 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad#2",
+      "title": "黃仁勳在美國聽證會上說了什麼？",
+      "meta": "BBC 中文 · 2026/12/4",
+      "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T11:27:05.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#0",
+      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
+      "meta": "BBC 中文 · 2026/12/4",
+      "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T09:57:17.000Z"
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad#0",
+      "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
+      "meta": "BBC 中文 · 2026/12/4",
+      "url": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T06:53:37.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad#0",
       "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
       "meta": "BBC 中文 · 2026/12/4",
@@ -26,7 +47,7 @@
       "publishedAt": "2026-12-04T02:35:44.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad#1",
       "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
       "meta": "BBC 中文 · 2026/12/4",
       "url": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss",
@@ -54,7 +75,7 @@
       "publishedAt": "2026-12-03T04:56:56.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad#1",
       "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
       "meta": "BBC 中文 · 2026/12/3",
       "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
@@ -75,25 +96,11 @@
       "publishedAt": "2026-12-03T04:06:42.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad#1",
-      "title": "朝鮮官媒：金正恩訪問中國天津",
-      "meta": "BBC 中文 · 2026/12/3",
-      "url": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T02:55:47.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad#2",
       "title": "BBC記者如何跟隨普京報導中美俄峰會",
       "meta": "BBC 中文 · 2026/12/2",
       "url": "https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-02T14:12:03.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad#1",
-      "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
-      "meta": "BBC 中文 · 2026/12/2",
-      "url": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T09:47:00.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad#1",
@@ -159,13 +166,6 @@
       "publishedAt": "2026-11-26T00:29:38.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad#2",
-      "title": "上海市委書記陳吉寧被查 中共高層明日之星意外隕落",
-      "meta": "BBC 中文 · 2026/11/25",
-      "url": "https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T11:14:10.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad#4",
       "title": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案",
       "meta": "BBC 中文 · 2026/11/25",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-11-12T01:45:18.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T06:51:27.382Z",
+  "updatedAt": "2026-12-04T17:05:45.382Z",
   "provider": "OneBench 公共资讯快照"
 }

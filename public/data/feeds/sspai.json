@@ -5,6 +5,20 @@
   "title": "少数派",
   "items": [
     {
+      "id": "sspai-https://sspai.com/post/120038",
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "meta": "少数派 · 2026/12/4",
+      "url": "https://sspai.com/post/120038",
+      "publishedAt": "2026-12-04T10:39:05.000Z"
+    },
+    {
+      "id": "sspai-https://sspai.com/post/119145",
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+      "meta": "少数派 · 2026/12/4",
+      "url": "https://sspai.com/post/119145",
+      "publishedAt": "2026-12-04T06:48:59.000Z"
+    },
+    {
       "id": "sspai-https://sspai.com/post/119956",
       "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
       "meta": "少数派 · 2026/12/4",
@@ -59,22 +73,8 @@
       "meta": "少数派 · 2026/12/2",
       "url": "https://sspai.com/post/84574",
       "publishedAt": "2026-12-02T06:55:00.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119867",
-      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-      "meta": "少数派 · 2026/12/2",
-      "url": "https://sspai.com/post/119867",
-      "publishedAt": "2026-12-02T03:37:05.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119902",
-      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-      "meta": "少数派 · 2026/12/2",
-      "url": "https://sspai.com/post/119902",
-      "publishedAt": "2026-12-02T00:56:16.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T06:51:27.382Z",
+  "updatedAt": "2026-12-04T17:05:45.382Z",
   "provider": "OneBench 公共资讯快照"
 }
