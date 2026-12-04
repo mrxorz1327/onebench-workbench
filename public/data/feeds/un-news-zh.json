@@ -5,6 +5,13 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143297",
+      "title": "【专题报道 I 前方视野】技术超前，保护落后：人工智能如何改变儿童面临的风险",
+      "meta": "联合国新闻 · 2026/12/2",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143297",
+      "publishedAt": "2026-12-02T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143295",
       "title": "西非再现海难，100余人遇难",
       "meta": "联合国新闻 · 2026/12/2",
@@ -206,15 +213,8 @@
       "meta": "联合国新闻 · 2026/11/25",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143265",
       "publishedAt": "2026-11-25T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143264",
-      "title": "人权高专警告：以色列针对巴勒斯坦人民犯下暴行罪的风险日益加剧",
-      "meta": "联合国新闻 · 2026/11/25",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143264",
-      "publishedAt": "2026-11-25T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:45:53.164Z",
+  "updatedAt": "2026-12-04T06:51:27.382Z",
   "provider": "OneBench 公共资讯快照"
 }
