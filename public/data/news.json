@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T10:52:26.317Z",
-  "expiresAt": "2026-12-05T16:52:26.317Z",
+  "generatedAt": "2026-12-05T20:40:09.922Z",
+  "expiresAt": "2026-12-06T02:40:09.922Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-05/10743381.shtml",
-      "title": "国际乒联混团世界杯：日本队战胜韩国队",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml",
+      "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
       "category": "综合",
-      "summary": "12月5日，四川成都，韩国队队员张禹珍在男单比赛中。当日，在2026年成都国际乒联混合团体世界杯半决赛比赛中，日本队以8:6战胜韩国队。中新社记者 安源 摄 12月5日，四川成都，日本队队员松岛辉空在混双比赛中。当日，在2026年成都国际乒联混合团体世界杯半决赛比赛中，日本队以8:6战胜韩国队。中新社记者 安源 摄 12月5日，四川成都，日本队队员大藤沙月与",
+      "summary": "沙特阿拉伯主导的多国联军发言人图尔基·马利基5日在社交媒体上说，联军已开始对也门胡塞武装“采取坚决的军事反击行动”。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743381.shtml",
-      "publishedAt": "2026-12-05T10:43:48.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml",
+      "publishedAt": "2026-12-05T15:41:46.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +50,230 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212731.shtml",
-      "title": "千余名新兵实弹射击",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml",
+      "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
+      "category": "综合",
+      "summary": "中新社华盛顿12月5日电 美国总统特朗普4日晚宣布，任命迈克尔·华尔兹(Michael Waltz)为白宫新闻秘书。华尔兹目前担任美国常驻联合国代表，他将于明年1月1日履新。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml",
+      "publishedAt": "2026-12-05T15:17:55.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743543.shtml",
+      "title": "沈海高速福鼎隧道着火事故最新消息汇总（现场视频+图片）",
+      "category": "综合",
+      "summary": "26名遇难者均为鲁BC3986乘客，隧道内墙体大面积破损变黑，涉事客车被熏黑……沈海高速福鼎隧道着火事故最新消息汇总(现场视频+图片)",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743543.shtml",
+      "publishedAt": "2026-12-05T14:51:28.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-05/10743542.shtml",
+      "title": "巩俐首演电视剧是“下凡”“降身价”？影视“鄙视链”早该翻篇了",
+      "category": "综合",
+      "summary": "12月2日，优酷官宣与演员巩俐合作其首部剧集作品，巩俐担任领衔主演，并出任创意总监。据平台方披露，该项目将讲述一个关于母子情感关系的故事。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743542.shtml",
+      "publishedAt": "2026-12-05T14:36:37.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
+      "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
+      "category": "综合",
+      "summary": "中新社郑州12月5日电 (记者 韩章云 阚力)作为2026年郑州—卢森堡“空中丝绸之路”国际合作论坛重要活动的“空中丝路”绿色与可持续发展平行论坛5日在河南郑州举办，与会的中外嘉宾围绕绿色航空、低碳物流、可持续航油、航空碳中和开展研讨，共探航空业绿色转型路径。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
+      "publishedAt": "2026-12-05T14:24:28.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743528.shtml",
+      "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
+      "category": "综合",
+      "summary": "中新社广东珠海12月5日电 (记者 蔡敏婕)第十六届中国国际航空航天博览会(下称：中国航展)将于12月7日在珠海开幕。中新社记者5日探营看到，海内外参展企业此次带来的各类新产品已在展区“就位”。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743528.shtml",
+      "publishedAt": "2026-12-05T14:23:22.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
+      "title": "中外科学家云南腾冲论道通用人工智能",
+      "category": "综合",
+      "summary": "中新社云南腾冲12月5日电 (记者 韩帅南)2026年腾冲科学家论坛5日在云南腾冲开幕。论坛举办期间，人工智能(AI)发展成为中外科学家关注的议题。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
+      "publishedAt": "2026-12-05T14:21:54.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-05/10743525.shtml",
+      "title": "滑雪大跳台世界杯北京站：中国选手刘梦婷摘银 苏翊鸣无缘奖牌",
+      "category": "综合",
+      "summary": "中新社北京12月5日电 (记者 国璇)2026-2027赛季国际雪联单板及自由式滑雪大跳台世界杯北京站5日在首钢滑雪大跳台“雪飞天”收官。中国选手刘梦婷连续第二次在“雪飞天”获得自由式滑雪女子组亚军，两届冬奥会冠军、中国选手苏翊鸣位列单板滑雪男子组第五，无缘领奖台。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743525.shtml",
+      "publishedAt": "2026-12-05T14:20:14.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743530.shtml",
+      "title": "沈海高速福鼎段吉坑隧道事故致26死10伤 5人被公安机关控制",
+      "category": "综合",
+      "summary": "中新社福建宁德12月5日电 (记者 吕巧琴 叶茂)宁德市“12·5”沈海高速吉坑隧道路段突发事件应急处置指挥部5日通报，事故目前已造成26人死亡、10人受伤；受伤人员目前正在医院救治，生命体征平稳；5人已被公安机关控制。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743530.shtml",
+      "publishedAt": "2026-12-05T14:11:05.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-05/10743524.shtml",
+      "title": "成都混团世界杯：中国乒乓球队十战十胜晋级决赛",
+      "category": "综合",
+      "summary": "中新社成都12月5日电 (王利文)5日举行的2026年成都国际乒联混合团体世界杯(成都混团世界杯)半决赛，中国队以8：1战胜德国队，取得开赛以来的十连胜，晋级决赛。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743524.shtml",
+      "publishedAt": "2026-12-05T14:10:21.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743523.shtml",
+      "title": "泰国总理提出拓展泰丝和泰服国际市场",
+      "category": "综合",
+      "summary": "中新社曼谷12月5日电 (王茜 李映民)泰国总理阿努廷5日表示，泰国将推动泰丝、地方织物和传统服饰与现代设计结合，开发适合不同年龄群体和日常穿着的时尚产品，进一步拓展国内外市场。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743523.shtml",
+      "publishedAt": "2026-12-05T14:02:11.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/aseaninfo/2026/12-05/10743522.shtml",
+      "title": "桂商侨商聚广西贺州共拓东融向海新机遇",
+      "category": "综合",
+      "summary": "中新社广西贺州12月5日电 (韦佳秀 郑燕军)“贺州是供港澳农产品的重要基地之一，当地可借助‘东融+向海’双通道优势，联动跨境电商与海外分销渠道，推动贺州特色产品深耕大湾区、扬帆东盟市场。”广西壮族自治区工商业联合会党组书记邓国忠5日在贺州说。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-05/10743522.shtml",
+      "publishedAt": "2026-12-05T14:00:17.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743512.shtml",
+      "title": "在皮尔巴拉看中澳携手“绿”动矿山",
+      "category": "综合",
+      "summary": "中新社澳大利亚珀斯12月5日电 题：在皮尔巴拉看中澳携手“绿”动矿山",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743512.shtml",
+      "publishedAt": "2026-12-05T13:56:31.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212769.shtml",
+      "title": "沈海高速福鼎段事故隧道已恢复左侧车道单道通行",
       "category": "综合",
       "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212731.shtml",
-      "publishedAt": "2026-12-05T10:43:05.000Z",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212769.shtml",
+      "publishedAt": "2026-12-05T13:44:00.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +284,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743404.shtml",
-      "title": "“暴热”后将直面寒潮降温“暴击”，大到暴雪范围同步扩大",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-05/10743504.shtml",
+      "title": "江西九江：赛城湖冬捕结束 生态有机鱼集中上市",
       "category": "综合",
-      "summary": "随着暖湿气流加强北上，中东部大范围雨雪、降温天气已经上线。为此，中央气象台已发布寒潮蓝色预警，中国气象局启动暴雪寒潮强对流四级应急响应。",
+      "summary": "12月4日，历经40天捕捞作业，江西省九江市八里湖新区赛城湖冬捕结束，花鲢、白鲢等生态有机鱼集中上市，销售期将持续一个月。赛城湖水域辽阔、水质优良，当地坚持“人放天养、自然生长”的生态养殖模式，养出的生态有机鱼深受消费者青睐。图为赛城湖冬捕现场。(无人机照片) 吴宝冰 摄 12月4日，历经40天捕捞作业，江西省九江市八里湖新区赛城湖冬捕结束，花鲢、白鲢等生态",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743404.shtml",
-      "publishedAt": "2026-12-05T10:41:44.000Z",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743504.shtml",
+      "publishedAt": "2026-12-05T13:31:31.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +302,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743403.shtml",
-      "title": "特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再次动武",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743490.shtml",
+      "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
       "category": "综合",
-      "summary": "中新网12月5日电 据《纽约时报》等美媒报道，当地时间4日，美国总统特朗普为对伊朗采取军事行动辩护，称即使这一行动对共和党中期选举造成不利影响，也是值得付出的“小代价”，并暗示美国可能再次对伊朗发动军事打击。",
+      "summary": "宪法是国家的根本法，是治国安邦的总章程。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743403.shtml",
-      "publishedAt": "2026-12-05T10:39:46.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743490.shtml",
+      "publishedAt": "2026-12-05T13:12:18.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +320,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-05/10743401.shtml",
-      "title": "首批三项湾区节水标准正式发布",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743489.shtml",
+      "title": "学习新语｜坚定维护宪法权威和尊严",
       "category": "综合",
-      "summary": "昨天(4日)，《粤港澳大湾区水嘴水效限定值及水效等级》《粤港澳大湾区淋浴器水效限定值及水效等级》《粤港澳大湾区优质饮用水水质标准》三项湾区节水标准正式发布。这是粤港澳大湾区节水产业联盟成立以来推出的首批湾区标准。",
+      "summary": "宪法是国家的根本法，是治国安邦的总章程。党的十八大以来，习近平总书记高度重视宪法在治国理政中的重要作用，强调“全面依法治国是国家治理的一场深刻革命，关系党执政兴国，关系人民幸福安康，关系党和国家长治久安”。今年12月4日是第十三个国家宪法日，一起重温总书记重要论述，弘扬宪法精神，维护宪法权威，做社会主义法治的忠实崇尚者、自觉遵守者、坚定捍卫者。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743401.shtml",
-      "publishedAt": "2026-12-05T10:36:52.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743489.shtml",
+      "publishedAt": "2026-12-05T13:11:06.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,14 +338,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-05/10743378.shtml",
-      "title": "2026年郑州—卢森堡“空中丝绸之路” 国际合作论坛在郑州举办",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-05/10743513.shtml",
+      "title": "短道速滑世巡赛北京站：中国小将决赛再现“兔子战术”",
       "category": "综合",
-      "summary": "图为2026年郑州—卢森堡“空中丝绸之路”国际合作论坛现场。中新社记者 范晓恒 摄 图为“空中丝路”高质量发展与全球产业协同圆桌对话现场。中新社记者 范晓恒 摄 图为嘉宾步入2026年郑州—卢森堡“空中丝绸之路”国际合作论坛会场。中新社记者 范晓恒 摄 图为外国嘉宾在了解国产机器人产品。中新社记者 范晓恒 摄 图为外国嘉宾在体验中国传统木版年画制作技艺。中新",
+      "summary": "中新社北京12月5日电 (记者 周昕)2026—2027赛季国际滑联短道速滑世界巡回赛北京站5日迎来首个决赛日。中国选手王天佑、张柏浩在男子1500米A组决赛中配合采用“兔子战术”，分获第七名和第六名。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743378.shtml",
-      "publishedAt": "2026-12-05T10:35:32.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743513.shtml",
+      "publishedAt": "2026-12-05T13:10:50.000Z",
       "tags": [
         "国内",
         "社会",
@@ -140,14 +356,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml",
-      "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743511.shtml",
+      "title": "沈海高速福鼎段事故隧道已恢复单道通行",
       "category": "综合",
-      "summary": "新华社北京12月5日电 近日，中共中央组织部、教育部、财政部、人力资源社会保障部、退役军人事务部、中央军委政治工作部、中央军委国防动员部联合印发新修订的《专职人民武装干部工作规定》(以下简称《规定》)。",
+      "summary": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)5日20时许，中新网记者在现场看到，因火灾事故封闭的沈海高速A道吉坑隧道已恢复单道通行。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml",
-      "publishedAt": "2026-12-05T10:35:02.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743511.shtml",
+      "publishedAt": "2026-12-05T13:07:34.000Z",
       "tags": [
         "国内",
         "社会",
@@ -158,14 +374,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-05/10743377.shtml",
-      "title": "2026闽台陈靖姑民俗文化交流暨陈靖姑文化海丝行活动在福州启幕",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743510.shtml",
+      "title": "河北锚定“一地三区”，京津冀生态环境支撑区建设为何要系统性重塑？",
       "category": "综合",
-      "summary": "12月5日，2026闽台陈靖姑民俗文化交流暨陈靖姑文化海丝行活动启动仪式在福州市仓山区中洲岛举行，两岸嘉宾及海外信众齐聚闽江之畔，共叙临水情缘。图为歌舞《临水同歌·情满四海》。中新社记者 吕明 摄 12月5日，2026闽台陈靖姑民俗文化交流暨陈靖姑文化海丝行活动启动仪式在福州市仓山区中洲岛举行，两岸嘉宾及海外信众齐聚闽江之畔，共叙临水情缘。图为启动仪式。中新",
+      "summary": "中新网石家庄12月5日电 题：河北锚定“一地三区”，京津冀生态环境支撑区建设为何要系统性重塑？",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743377.shtml",
-      "publishedAt": "2026-12-05T10:34:16.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743510.shtml",
+      "publishedAt": "2026-12-05T13:06:10.000Z",
       "tags": [
         "国内",
         "社会",
@@ -176,14 +392,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743397.shtml",
-      "title": "国内航线燃油附加费今起上调",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
+      "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
       "category": "综合",
-      "summary": "记者从多家航空公司了解到，从12月5日(含)起销售的国内航线客票，燃油附加费将上调。",
+      "summary": "中新社上海12月5日电 (范宇斌)上海浦东陆家嘴核心商圈地标正大广场新一轮业态升级将引入泰国正大集团首创的“快乐健康幸福城”商业模式，从传统购物场所转向全龄化生活体验空间。正大集团资深副董事长罗家顺近日在上海接受中新社记者专访，讲述这家老牌侨企与浦东同频开放的成长历程。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743397.shtml",
-      "publishedAt": "2026-12-05T10:33:14.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
+      "publishedAt": "2026-12-05T13:04:22.000Z",
       "tags": [
         "国内",
         "社会",
@@ -194,14 +410,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743396.shtml",
-      "title": "鼠鼠上天当航天员！国产脑机接口闯进太空，这波操作太敢想！",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-05/10743507.shtml",
+      "title": "古都西安上演“无界”剧场 艺术融入市井日常",
       "category": "综合",
-      "summary": "谁能想到，现在航天员队伍里都已经出现小老鼠的身影了！",
+      "summary": "中新社西安12月5日电 题：古都西安上演“无界”剧场 艺术融入市井日常",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743396.shtml",
-      "publishedAt": "2026-12-05T10:31:06.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743507.shtml",
+      "publishedAt": "2026-12-05T13:02:34.000Z",
       "tags": [
         "国内",
         "社会",
@@ -212,14 +428,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743389.shtml",
-      "title": "高速隧道遇火灾 该如何安全逃生？",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
+      "title": "2026年“中华美食·西藏味道”美食大赛总决赛在拉萨开赛",
       "category": "综合",
-      "summary": "高速隧道形似横向的“烟囱”，一旦发生火灾，有毒有害烟雾聚集量大、扩散速度快，同时隧道通行空间狭窄，车辆易拥堵滞留，极易造成重大人员伤亡。遇到隧道起火，应该如何科学逃生？",
+      "summary": "中新网拉萨12月5日电 (卢鑫)2026年“中华美食·西藏味道”美食大赛总决赛5日在拉萨开赛。大赛设健康营养套餐主体赛事和甜茶、藏面制作单项技能挑战赛配套赛事，来自西藏各市地的94名厨艺精英齐聚赛场，开启为期两天的厨艺比拼。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743389.shtml",
-      "publishedAt": "2026-12-05T10:23:27.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
+      "publishedAt": "2026-12-05T13:01:04.000Z",
       "tags": [
         "国内",
         "社会",
@@ -230,14 +446,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743388.shtml",
-      "title": "沈海高速福鼎隧道着火事故：客车及货车驾驶员等5人已被公安机关控制",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743508.shtml",
+      "title": "中外专家学者在上海共论新科技革命时代的大学人才培养",
       "category": "综合",
-      "summary": "12月5日，宁德市“12·5”沈海高速吉坑隧道路段突发事件应急处置指挥部发布关于沈海高速公路吉坑隧道火情处置情况的通报，详情如下。",
+      "summary": "中新社上海12月5日电 (记者 许婧)2026高等教育国际论坛年会5日在同济大学开幕。来自36个国家和地区以及20余个国际组织和政府机构代表，近500位中外大学校长、专家学者齐聚一堂，围绕人工智能浪潮下高等教育变革、拔尖创新人才培养等议题展开深入研讨。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743388.shtml",
-      "publishedAt": "2026-12-05T10:15:13.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743508.shtml",
+      "publishedAt": "2026-12-05T13:00:12.000Z",
       "tags": [
         "国内",
         "社会",
@@ -248,14 +464,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743384.shtml",
-      "title": "高市576.7万日元形象费，加剧日本政治信任危机",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
+      "title": "11月中国仓储指数重回扩张区间 行业运行企稳向好",
       "category": "综合",
-      "summary": "化妆费121万日元、发型及妆容支持费66万日元、宣传照拍摄及展板设计费约60万日元、视觉品牌形象支持费330万日元……",
+      "summary": "中新社北京12月5日电 (记者 阮煜琳)中国物流与采购联合会5日发布的数据显示，11月份，中国仓储指数为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间，行业运行企稳向好。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743384.shtml",
-      "publishedAt": "2026-12-05T10:12:33.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
+      "publishedAt": "2026-12-05T12:58:36.000Z",
       "tags": [
         "国内",
         "社会",
@@ -266,14 +482,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743386.shtml",
-      "title": "首个信息通信行业反诈自律公约发布",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743488.shtml",
+      "title": "习近平总书记同文艺工作者的故事",
       "category": "综合",
-      "summary": "由信息通信行业反诈中心联合中国通信学会共同编制的《防范治理电信网络诈骗自律公约》今天(12月5日)在广州发布，来自基础电信、移动智能终端、互联网领域的24家企业共同签署公约，这是信息通信行业首个专门针对反诈工作的自律性公约。",
+      "summary": "新华社北京12月5日电#8195;题：习近平总书记同文艺工作者的故事",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743386.shtml",
-      "publishedAt": "2026-12-05T10:11:00.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743488.shtml",
+      "publishedAt": "2026-12-05T12:55:13.000Z",
       "tags": [
         "国内",
         "社会",
@@ -284,14 +500,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dxw/2026/12-05/10743379.shtml",
-      "title": "东西问丨乌鲁木齐夜生活，让南非记者发现新疆密码",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-05/10743500.shtml",
+      "title": "第八届海南岛国际电影节将展映108部中外影片",
       "category": "综合",
-      "summary": "中新社记者 孙翔",
+      "summary": "中新网三亚12月5日电 (张月和)海南岛国际电影节(下称“电影节”)组委会5日透露，第八届海南岛国际电影节将于6日晚在三亚开幕，筹备工作已全部就绪。本届电影节精选108部中外佳作展映，片单横跨欧美、拉美与亚洲，将成为年末观察世界电影的重要窗口。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dxw/2026/12-05/10743379.shtml",
-      "publishedAt": "2026-12-05T10:09:42.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743500.shtml",
+      "publishedAt": "2026-12-05T12:51:53.000Z",
       "tags": [
         "国内",
         "社会",
@@ -302,14 +518,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-05/10743376.shtml",
-      "title": "马瑞泽凭《向北》获年度推荐微短剧男演员：真人演员胜在“活人感”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
+      "title": "打造高教“超级入口” 教学智能体应用广场数字人在沪亮相",
       "category": "综合",
-      "summary": "中新网长沙12月5日电 (记者 邓霞)12月4日晚，以“马栏苔花开 短剧群芳来”为主题的2026视听中国·马栏山微短剧之夜在长沙举行。凭借微短剧《向北》中“秦川”一角，演员马瑞泽获评年度推荐微短剧男演员。《向北》也获评融合赋能微短剧年度推荐作品。接受中新网采访时，马瑞泽谈及AI技术给演员行业带来的冲击，认为真人演员的核心竞争力，在于其独有的“活人感”。",
+      "summary": "中新网上海12月5日电 (记者 许婧)在5日开幕的2026高等教育国际论坛年会上，教学智能体应用广场数字人T-Agent亮相，与同济大学师生共同进行了教学智能体展示，以济骐(GeeKey)智能体为例，把“师—生—机”协同教学的实景未来课堂搬到了中外嘉宾面前。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743376.shtml",
-      "publishedAt": "2026-12-05T10:03:22.000Z",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
+      "publishedAt": "2026-12-05T12:51:31.000Z",
       "tags": [
         "国内",
         "社会",
@@ -320,14 +536,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743375.shtml",
-      "title": "2026西安国际创业大赛举办 搭建创业者与城市共生舞台",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-05/10743499.shtml",
+      "title": "福州启动2026书香文化月 水系文化融入全民阅读",
       "category": "综合",
-      "summary": "中新网西安12月5日电 (记者 杨英琦)7分钟陈述、5分钟答辩，12分钟里如何讲清一个创业设想？2026西安国际创业大赛总决赛4日在西安举行，经过激烈比拼，40个项目分获初创组、成长组奖项。至此，这场持续三个月的赛事迎来圆满收官。",
+      "summary": "中新网福州12月5日电 (叶秋云)由福州市文化和旅游局主办、福州市图书馆(德旺图书馆)承办的2026书香文化月5日在福州启幕。活动立足福州市图书馆临江而立的独特区位优势，以福州水系文化为核心切入点，以书为媒，邀市民、游客赴一场“水岸之约”。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743375.shtml",
-      "publishedAt": "2026-12-05T10:02:42.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743499.shtml",
+      "publishedAt": "2026-12-05T12:51:27.000Z",
       "tags": [
         "国内",
         "社会",
@@ -338,230 +554,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/fz/2026/12-05/10743374.shtml",
-      "title": "天津创新机制深化扫黑除恶 7月以来打掉黑恶势力团伙54个",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743502.shtml",
+      "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
       "category": "综合",
-      "summary": "中新网天津12月5日电 (记者 江莹)4日，天津市政府新闻办举行平安天津建设专题新闻发布会。记者从会上获悉，7月以来，天津市已打掉黑恶势力团伙54个，抓获犯罪嫌疑人304人，破获各类刑事案件277起，创新机制、强力推进，深化扫黑除恶取得阶段性进展。",
+      "summary": "中新网珠海12月5日电 (记者 蔡敏婕)第十六届中国国际航空航天博览会(下称：中国航展)将于11月7日在珠海开幕。中新网记者5日探营看到，海内外参展企业此次带来的新产品已在展区“就位”。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743374.shtml",
-      "publishedAt": "2026-12-05T10:01:40.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743373.shtml",
-      "title": "湖北襄阳布局钠电产业 壮大新能源新材料产业集群",
-      "category": "综合",
-      "summary": "中新网襄阳12月5日电 (张倩龙 陈建 杨士鑫)容百集团襄阳(一期)20万吨钠电正极材料一体化项目5日在襄阳高新区开工，建成后将成为全球产能规模最大的钠离子电池正极材料制造基地。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743373.shtml",
-      "publishedAt": "2026-12-05T10:00:18.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743371.shtml",
-      "title": "长三角多地创下12月最高气温纪录",
-      "category": "综合",
-      "summary": "中新网杭州12月5日电(记者 王逸飞)5日，长三角地区气温继续冲高。据江浙沪皖气象部门消息，当日三省一市有多地刷新12月上旬乃至12月的最高气温纪录。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743371.shtml",
-      "publishedAt": "2026-12-05T09:34:43.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743370.shtml",
-      "title": "第十四届全球视频媒体论坛开幕 全球媒体“湘”约长沙",
-      "category": "综合",
-      "summary": "中新网长沙12月5日电 (张雪盈)第十四届全球视频媒体论坛5日在长沙开幕，9个国际组织代表、28家境外媒体机构负责人和42位境外嘉宾齐聚长沙，围绕全球视频媒体数智化发展、国际传播能力建设等开展交流研讨，深化全球视频媒体交流合作。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743370.shtml",
-      "publishedAt": "2026-12-05T09:30:12.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743368.shtml",
-      "title": "张雪机车生产研发基地在重庆开工",
-      "category": "综合",
-      "summary": "中新社重庆12月5日电 (记者 钟旖)张雪机车生产研发基地5日在重庆市两江新区开工。基地全面达产后，张雪机车年产能将达到50万辆，年产值达100亿元(人民币，下同)。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743368.shtml",
-      "publishedAt": "2026-12-05T09:29:04.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743367.shtml",
-      "title": "富春山水滋养两岸青年文创佳作迭出",
-      "category": "综合",
-      "summary": "中新社杭州12月5日电 (郭其钰)筑台引凤·两岸青年文创大赛交流活动5日在浙江杭州富春江畔举办，两岸青年以《富春山居图》为纽带，以富春山水为灵感，创作出一批兼具审美意趣与实用价值的文创作品，诠释了青年创作者对传统山水文化的多元表达。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743367.shtml",
-      "publishedAt": "2026-12-05T09:27:44.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-05/10743366.shtml",
-      "title": "2026年北师大版书法教材实验区交流研讨会在京举行",
-      "category": "综合",
-      "summary": "中新网北京12月5日电 “翰墨修身 以书育人——2026年北师大版书法教材实验区交流研讨会”12月2日至4日在北京举行。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743366.shtml",
-      "publishedAt": "2026-12-05T09:26:34.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743286.shtml",
-      "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化",
-      "category": "综合",
-      "summary": "央视网消息(新闻联播)：习近平总书记指出：“没有农业农村现代化，社会主义现代化就是不全面的。”",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743286.shtml",
-      "publishedAt": "2026-12-05T09:24:22.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743363.shtml",
-      "title": "“一国两制”的成功实践学术研讨会举行 学者建言高水平法治护航",
-      "category": "综合",
-      "summary": "中新网北京12月5日电 (记者 张素)3日至4日，“统筹推进国内法治与涉外法治——‘一国两制’的成功实践”学术研讨会在北京举行。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743363.shtml",
-      "publishedAt": "2026-12-05T09:24:14.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743369.shtml",
-      "title": "海军舰艇驻泊高栏港 第十六届中国航展海上装备展示区投用",
-      "category": "综合",
-      "summary": "中新社珠海12月5日电 (记者 邓媛雯)075型两栖攻击舰、055型导弹驱逐舰等3艘海军舰艇5日顺利驻泊珠海高栏港，第十六届中国国际航空航天博览会(即中国航展)海上装备展示区顺利投用，展示活动即将拉开序幕。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743369.shtml",
-      "publishedAt": "2026-12-05T09:23:50.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743288.shtml",
-      "title": "学习·故事丨习近平签发的这张毕业证，见证“格外关心、格外关注”",
-      "category": "综合",
-      "summary": "“像你们这样的家庭，家里有人得了重病，是可以申请低保救助的……”近日，已从福建省闽清县残联退休的黄道亮在医院就诊时，遇到残疾人家庭，热心讲起助残政策。“碰到了，就多讲两句。”他说。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743288.shtml",
-      "publishedAt": "2026-12-05T09:20:50.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743285.shtml",
-      "title": "学习手记｜从党性入手 抓住作风问题本质",
-      "category": "综合",
-      "summary": "“作风问题本质上是党性问题。”在中央八项规定出台14周年之际，重温习近平总书记的重要论断，更能体悟其中直击要害的深刻洞见、管党治党的深远考量。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743285.shtml",
-      "publishedAt": "2026-12-05T09:17:26.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743355.shtml",
-      "title": "2026年郑州—卢森堡“空中丝绸之路” 国际合作论坛在郑州举办",
-      "category": "综合",
-      "summary": "中新网郑州12月5日电 (记者 韩章云 阚力)12月5日，2026年郑州—卢森堡“空中丝绸之路”国际合作论坛在郑州开幕。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743355.shtml",
-      "publishedAt": "2026-12-05T09:14:37.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743502.shtml",
+      "publishedAt": "2026-12-05T12:50:45.000Z",
       "tags": [
         "国内",
         "社会",
