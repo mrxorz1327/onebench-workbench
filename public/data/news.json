@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:48:36.534Z",
-  "expiresAt": "2026-12-25T21:48:36.534Z",
+  "generatedAt": "2026-12-25T21:21:41.959Z",
+  "expiresAt": "2026-12-26T03:21:41.959Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,77 @@
     }
   ],
   "items": [
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad#0",
+      "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+      "category": "国际",
+      "summary": "今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T17:09:33.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
+      "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
+      "category": "综合",
+      "summary": "中新社沈阳12月25日电 (记者 韩宏)2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮，辽宁队25日晚主场迎战天津队，最终以109比103战胜天津队，迎来两连胜。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
+      "publishedAt": "2026-12-25T16:22:34.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
+      "title": "一图读懂·公益诉讼检察工作情况",
+      "category": "综合",
+      "summary": "文案：罗丽丽 袁瑜晨",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
+      "publishedAt": "2026-12-25T15:45:58.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
+      "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
+      "category": "综合",
+      "summary": "市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
+      "publishedAt": "2026-12-25T15:38:02.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-25/10755103.shtml",
       "title": "目录“上新”，用药选择更多负担更轻",
@@ -518,60 +589,6 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-25/10754982.shtml",
-      "title": "让文化入戏 《家业》主创分享徽墨题材创作经验",
-      "category": "综合",
-      "summary": "中新网北京12月25日电 (记者 高凯)近日，电视剧《家业》接连亮相国剧盛典、2026安徽广播电视精品创作周及“讲好故事，讲‘好故事’”电视剧(网络剧)创作对话论坛，主创人员在活动中分享了创作过程与心得。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754982.shtml",
-      "publishedAt": "2026-12-25T14:19:15.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-25/10755072.shtml",
-      "title": "哈尔滨松花江冰雪嘉年华迎客 首次推出NPC互动体验",
-      "category": "综合",
-      "summary": "中新社哈尔滨12月25日电 (记者 王琳)第九届哈尔滨松花江冰雪嘉年华25日迎客，以“快乐冰雪·冰城交响”为主题，在松花江畔打造总面积约140万平方米的江上冰雪乐园，首次推出“雪梦冰河”NPC(非玩家角色)沉浸式情景互动体验。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755072.shtml",
-      "publishedAt": "2026-12-25T14:18:33.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-25/10754980.shtml",
-      "title": "浙江湖州：青年+AI，“一人公司”如何闯出新天地？",
-      "category": "综合",
-      "summary": "中新网湖州12月25日电(黄彦君 张志炜)近年来，一种名为OPC的新型创业形态在浙江各地悄然兴起。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754980.shtml",
-      "publishedAt": "2026-12-25T14:18:33.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad#1",
       "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
       "category": "国际",
@@ -694,7 +711,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad#1",
       "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
       "category": "国际",
       "summary": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
@@ -1114,7 +1131,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad#1",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad#5",
       "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
       "category": "国际",
       "summary": "中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。",
@@ -1883,23 +1900,6 @@
         "育儿",
         "家庭",
         "公共卫生"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#5",
-      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
-      "category": "国际",
-      "summary": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T00:14:03.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
       ],
       "hot": false
     },
