@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T22:00:43.580Z",
-  "expiresAt": "2026-12-27T04:00:43.580Z",
+  "generatedAt": "2026-12-27T01:39:28.113Z",
+  "expiresAt": "2026-12-27T07:39:28.113Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
-      "title": "年底敬自己",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
+      "title": "古巴国家主席：古巴不会投降 也不会措手不及",
       "category": "综合",
-      "summary": "中新网12月27日电 2026年即将结束，敬认真走过这一年的自己。敬奔波日常，敬情绪起伏，也敬藏在烟火里的细碎欢喜。接纳所有不期而遇，来年继续从容向前。",
+      "summary": "当地时间26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
-      "publishedAt": "2026-12-26T16:07:30.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
+      "publishedAt": "2026-12-27T01:29:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +50,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
-      "title": "2026热梗考试你能过第二关吗",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-27/10755460.shtml",
+      "title": "我国成功发射吉利星座07组卫星",
       "category": "综合",
-      "summary": "中新网12月27日电 网络瞬息万变，热梗留存瞬间。这一年，从萝卜纸巾猫到不烧心，从爱你老己到闪身步，上网冲浪人集合，看看你能猜出几个！",
+      "summary": "新华社山东海阳12月27日电(李国利、李宸)12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
-      "publishedAt": "2026-12-26T16:00:06.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755460.shtml",
+      "publishedAt": "2026-12-27T01:28:23.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +68,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
-      "title": "CBA常规赛：山西队终结青岛队四连胜",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
+      "title": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
       "category": "综合",
-      "summary": "中新社太原12月26日电 (记者 胡健)12月26日晚，在山西太原进行的2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮比赛中，山西汾酒队在主场以105比95战胜青岛崂山啤酒队，收获两连胜的同时终结对手四连胜。",
+      "summary": "中新网12月27日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆西部山区、山东半岛等地降雪较强。预计未来三天，新疆西部、西藏西部和南部等地部分地区将有较强降雪，关注对交通、农牧业、生产生活、旅游等的影响；27日，西藏、青海、内蒙古和南部海区仍有大风天气，关注对简易搭建物及海上作业平台、航行船舶等影响。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
-      "publishedAt": "2026-12-26T15:14:39.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
+      "publishedAt": "2026-12-27T01:23:03.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +86,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
-      "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755456.shtml",
+      "title": "广西桂林会仙板鸭美食圩启幕",
       "category": "综合",
-      "summary": "记者26日从安徽省铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。",
+      "summary": "中新网桂林12月27日电(杨宗盛 王妍妍)2026年会仙板鸭美食圩26日在广西桂林市临桂区会仙镇沐宦头村玻璃田景区启幕。活动以会仙板鸭非遗腌制技艺为主线，融合徐霞客文化、八仙民俗和本地农文旅资源，设置民俗巡游、美食品鉴、产业对接、游园体验等内容。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
-      "publishedAt": "2026-12-26T15:12:17.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755456.shtml",
+      "publishedAt": "2026-12-27T01:16:57.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +104,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
-      "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+      "title": "武宜高铁开通一周年 宜昌北站客流超200万",
       "category": "综合",
-      "summary": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
+      "summary": "中新网武汉12月27电(苏文睿 余哲)2025年12月26日，武宜高铁开通运营，宜昌北站同步投用。一年来，这条高铁不仅改变宜昌出行版图，也为沿线城市承接产业、汇聚人才、拓展文旅市场打开新空间。对宜昌车务段而言，武宜高铁既是运输线，更是服务地方发展的责任线。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
-      "publishedAt": "2026-12-26T14:35:58.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+      "publishedAt": "2026-12-27T01:15:19.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,14 +122,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
-      "title": "仓颉输入法发明人朱邦复离世 享年89岁",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755454.shtml",
+      "title": "特写：潮白河畔的协同新图景",
       "category": "综合",
-      "summary": "中新社台北12月26日电 综合台湾媒体26日报道，仓颉输入法发明人朱邦复25日凌晨离世，享年89岁。",
+      "summary": "中新网廊坊12月27日电 题：特写：潮白河畔的协同新图景",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
-      "publishedAt": "2026-12-26T14:34:10.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755454.shtml",
+      "publishedAt": "2026-12-27T01:14:06.000Z",
       "tags": [
         "国内",
         "社会",
@@ -140,14 +140,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
-      "title": "期待金砖“中国年”好戏连台",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-27/10755457.shtml",
+      "title": "国家艺术基金资助项目粤剧《热血》在南宁首演",
       "category": "综合",
-      "summary": "近日，印度已正式将金砖国家轮值主席国席位移交中国。“大金砖”将在2027年中国接任之年开启第三个“金色十年”。外界普遍认为，中国担任金砖东道主，金砖合作注定将迎来务实与创新齐头并进的一年。",
+      "summary": "中新网南宁12月27日电(俞靖)12月25日晚，2026年度国家艺术基金资助项目粤剧《热血》在广西艺术学校桂花剧场首演。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
-      "publishedAt": "2026-12-26T14:03:10.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755457.shtml",
+      "publishedAt": "2026-12-27T01:13:48.000Z",
       "tags": [
         "国内",
         "社会",
@@ -158,14 +158,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
-      "title": "海外博主看中国｜中国农业无人机还能这么用？",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-27/10755453.shtml",
+      "title": "广西百色赴广州推介冬游资源 对接湾区市场",
       "category": "综合",
-      "summary": "近日，一位美国的海外博主(Eastern Core)关注到，中国农业无人机展现出了不一样的“本领”：它们不仅能喷洒农药，还能为果园授粉、投放害虫天敌，甚至帮助农民运输水果。从田间地头到高山果园，农业无人机正在解锁更多应用场景，为中国农业生产提供新的助力。",
+      "summary": "中新网广州12月27日电 (记者 程景伟)“红城暖如春 冬游正当时”2026年广西百色文化旅游推广暨湾区产业招商活动26日在广州举行，把百色的红色、山水、风情与康养等特色文旅产品带到羊城，为粤港澳大湾区居民搭建了可看可感、可触可及的文旅体验场景。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
-      "publishedAt": "2026-12-26T13:58:10.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755453.shtml",
+      "publishedAt": "2026-12-27T01:12:40.000Z",
       "tags": [
         "国内",
         "社会",
@@ -176,14 +176,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
-      "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755452.shtml",
+      "title": "让游客慢下来，乡村活起来：武夷山茶旅融合探新路",
       "category": "综合",
-      "summary": "日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？",
+      "summary": "中新网福建12月27日电(宋雪晴)过去，王倩云经营茶厂，主要依靠老客户和熟人介绍。如今，越来越多游客循着茶香走进店里，看看茶叶、品尝岩茶，听制茶师傅讲讲背后的故事，再挑上几盒带走。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
-      "publishedAt": "2026-12-26T13:51:32.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755452.shtml",
+      "publishedAt": "2026-12-27T01:10:54.000Z",
       "tags": [
         "国内",
         "社会",
@@ -194,14 +194,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
-      "title": "世界发展越快，越需长远眼光",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
+      "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
       "category": "综合",
-      "summary": "七十多年来，中国通过一个个接续推进的五年规划，为国家发展擘画蓝图。如今，这一长期坚持的发展实践正引起西方国家领导人的关注。",
+      "summary": "中新网广州12月27日电 (记者 郭军)第二届全球变革与中国企业高质量出海论坛26日在暨南大学举行。论坛聚焦华商经济发展与中国企业高质量出海，围绕全球变革下的产业结构演进、产业政策、企业竞争力、品牌全球化和国际化路径等议题展开研讨。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
-      "publishedAt": "2026-12-26T13:43:17.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
+      "publishedAt": "2026-12-27T01:08:12.000Z",
       "tags": [
         "国内",
         "社会",
@@ -212,14 +212,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-26/10755409.shtml",
-      "title": "【好评中国】超3亿人次以旧换新，从百姓生活的“含新量”看经济的“含金量”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755458.shtml",
+      "title": "（寻味中华｜技艺）赫哲族鱼皮载史 渔猎新艺传海内外",
       "category": "综合",
-      "summary": "岁末年终，翻一翻自家的消费账本，或许就能发现这一年日子里的新变化。换一台节能空调，添一件智能厨电，开上一辆新能源汽车……千家万户的换新账本，汇成了一份亮眼的中国经济成绩单。2026年以来，消费品以旧换新带动相关商品销售超2.4万亿元，惠及超3亿人次。从一家一户生活品质的提升中，我们看到了中国经济向新发展的澎湃动能。",
+      "summary": "中新社哈尔滨12月27日电 题：赫哲族鱼皮载史 渔猎新艺传海内外",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755409.shtml",
-      "publishedAt": "2026-12-26T13:37:51.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755458.shtml",
+      "publishedAt": "2026-12-27T01:07:48.000Z",
       "tags": [
         "国内",
         "社会",
@@ -230,14 +230,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml",
-      "title": "好评中国丨数瞰新发展：三组数字读懂一个流动的中国",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
+      "title": "南防铁路钦防段增建二线全线开通",
       "category": "综合",
-      "summary": "12月21日，今年第2000亿件快件从杭州一家工厂发出，由顺丰承运，去往内蒙古。就在这几天，交通运输部、国家邮政局、中国物品编码中心接连公布三组数字：2026年全年交通固定资产投资预计3.4万亿元；快递年业务量首次突破2000亿件；消费品品种累计超过2.6亿款。通道、包裹、货架，连起来是一条流动的链子。链子有多长，数字里写着；那头有没有人，数字里没写。",
+      "summary": "中新网南宁12月27日电(黄有贤 罗婕 陈宙)12月26日5时32分，一列货运列车平稳驶过防城港北站普速场新铺设的股道。以此为标志，防城港北站改造工程圆满完成，南宁至防城港铁路钦州至防城港段增建二线(以下简称“钦防增建二线”)全线贯通，西部陆海新通道运输能力进一步提升。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml",
-      "publishedAt": "2026-12-26T13:32:46.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
+      "publishedAt": "2026-12-27T01:06:28.000Z",
       "tags": [
         "国内",
         "社会",
@@ -248,14 +248,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
-      "title": "中国成功发射遥感五十六号04-09星",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+      "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
       "category": "综合",
-      "summary": "中新社北京12月26日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月26日19时40分，中国在酒泉卫星发射中心使用长征四号乙运载火箭，将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+      "summary": "中新网重庆12月27日电 (马佳欣)26日，装载两个锂电池储能柜的列车从重庆出发，驶往福建省厦门市东孚站，储能柜抵达后将转海运发往中东地区。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
-      "publishedAt": "2026-12-26T13:29:24.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+      "publishedAt": "2026-12-27T01:04:06.000Z",
       "tags": [
         "国内",
         "社会",
@@ -266,14 +266,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
-      "title": "全国大众冰雪季主会场首次在广东启动",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-27/10755444.shtml",
+      "title": "家书抵万金 山西4770份新春暖心包发往7个国家",
       "category": "综合",
-      "summary": "中新社深圳12月26日电 (记者 索有为)以“冰雪耀湾区 一起向未来”为主题的第十三届全国大众冰雪季主会场启动仪式26日在深圳市前海冰雪世界举行，这是全国大众冰雪季主会场首次在广东启动。",
+      "summary": "中新网太原12月27日电 (记者 李庭耀 杨杰英)山西省2027年“暖侨行动·新春暖心包”起运仪式26日在太原举行。4770份承载三晋乡情的新春暖心包将陆续寄往中国驻7个国家和地区的使领馆，送到海外侨胞手中。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
-      "publishedAt": "2026-12-26T13:25:48.000Z",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755444.shtml",
+      "publishedAt": "2026-12-27T01:02:08.000Z",
       "tags": [
         "国内",
         "社会",
@@ -284,14 +284,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
-      "title": "英媒：全球舆论朝对中国有利方向转变",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755443.shtml",
+      "title": "浙江宁波东钱湖跨年冬捕季启幕 70斤大青鱼拍卖成交",
       "category": "综合",
-      "summary": "英国《经济学人》周刊网站11月18日刊登题为《全球舆论朝对中国有利的方向转变》的文章，作者是弗雷德·陈。主要内容如下：",
+      "summary": "中新网宁波12月27日电 (张斌)12月26日，“钱湖有渔”2027东钱湖跨年冬捕季在浙江宁波东钱湖启幕，当日共捕获花鲢、白鲢、青鱼、鲫鱼等各类鲜鱼约2.5万公斤。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
-      "publishedAt": "2026-12-26T13:13:09.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755443.shtml",
+      "publishedAt": "2026-12-27T01:01:02.000Z",
       "tags": [
         "国内",
         "社会",
@@ -302,14 +302,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
-      "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755442.shtml",
+      "title": "打造产业新生态 南昌智能穿戴研发制造服务平台发布",
       "category": "综合",
-      "summary": "住房城乡建设部昨天表示，2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”，企业建设“好房子”；完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条；规范发展住房租赁市场，培育市场化、专业化住房租赁企业。",
+      "summary": "中新网南昌12月27日电 (卢梦梦)2026中国(南昌)智能穿戴产业协同与高端智造专场对接活动26日在江西南昌举行，南昌智能穿戴研发制造服务平台在活动上发布。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
-      "publishedAt": "2026-12-26T13:10:57.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755442.shtml",
+      "publishedAt": "2026-12-27T00:57:53.000Z",
       "tags": [
         "国内",
         "社会",
@@ -320,14 +320,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755399.shtml",
-      "title": "67所高校学生在京竞技“人工智能+”创新大赛 促校企协同创新",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755450.shtml",
+      "title": "“我的店名被英国公司起诉了” 这起商标“碰瓷”案判了",
       "category": "综合",
-      "summary": "中新网北京12月26日电 (记者 陈杭)以“智领新质 共创未来”为主题的第二届北京市大学生“人工智能+”创新大赛总决赛26日在北京举行。本届大赛按照“高校预选推荐—企业分赛场实战选拔—北京市线下决赛”三段式赛制。决赛设置特等奖、最受欢迎奖、最佳解决方案奖等特色奖项，并将评选优秀组织奖和优秀指导教师奖。",
+      "summary": "本周，张猛的理发店，照常营业。而不久前的那场官司，也让他对那块已经用了八年的招牌，有了更特殊的感情。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755399.shtml",
-      "publishedAt": "2026-12-26T13:07:05.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755450.shtml",
+      "publishedAt": "2026-12-27T00:56:51.000Z",
       "tags": [
         "国内",
         "社会",
@@ -338,14 +338,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755398.shtml",
-      "title": "百余名专家学者齐聚云南腾冲 共话国家安全与边疆治理",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-27/10755440.shtml",
+      "title": "老中青演员同台献艺 共叙广西彩调七秩岁月",
       "category": "综合",
-      "summary": "中新网云南腾冲12月26日电 (时文枝)国家安全与边疆治理学术研讨会26日在云南省腾冲市召开。百余名国内高校、科研机构的专家学者齐聚“极边第一城”，立足西南边疆区位特点与治理实际，围绕国家安全与边疆治理领域重大理论与实践问题展开研讨。",
+      "summary": "中新网南宁12月27日电(俞靖)调子七十载 山茶续华章——经典彩调剧展演季暨广西戏剧院彩调剧团建团70周年系列展演活动，26日在广西民族剧院小剧场启幕，老中青彩调演员同台献艺，传承剧团扎根乡土、守正创新的艺术精神，接续彩调薪火。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755398.shtml",
-      "publishedAt": "2026-12-26T13:07:03.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755440.shtml",
+      "publishedAt": "2026-12-27T00:55:45.000Z",
       "tags": [
         "国内",
         "社会",
@@ -356,14 +356,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
-      "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755449.shtml",
+      "title": "街头“一元购”背后牵出大病筹款灰色链条 谁在利用公众的同情心牟利？",
       "category": "综合",
-      "summary": "中新网昆明12月26日电 (时文枝)2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达662.09万元。日前，云南省曲靖市应急管理局公布《曲靖富源“7·11”较大道路交通事故调查报告》(以下简称报告)。",
+      "summary": "最近，在广东、福建等地的菜市场门口和学校周边，有人穿着红色马甲，摆出塑料凳和收纳箱，招牌上写着“一元购”“免费领”。不少人把手机递过去，对方滑开微信，很快利用群发助手给通讯录好友群发了一条大病筹款链接。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
-      "publishedAt": "2026-12-26T13:03:22.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755449.shtml",
+      "publishedAt": "2026-12-27T00:55:31.000Z",
       "tags": [
         "国内",
         "社会",
@@ -374,14 +374,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
-      "title": "一张雪票串联多元业态 山东济南释放冰雪全链条消费潜力",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755438.shtml",
+      "title": "防寒“三件套”为动车组披上专属“防护铠甲”",
       "category": "综合",
-      "summary": "中新网济南12月26日电 (记者 孙婷婷)山东济南立足“千泉之城”独特禀赋，以泉水文化为内核，统筹串联冰雪场地、温泉资源、特色美食、古城街区等冬季文旅要素，发展“冰雪+”融合业态，以一张雪票串联多元业态，释放冰雪全链条消费潜力，推动“冷资源”变成“热消费”，让市民游客在冰雪体验中品读泉城冬韵。",
+      "summary": "中新网兰州12月27日电(高莹 陕飞飞 冯寅)12月26日，记者走进兰州铁路局兰州车辆段兰州西动车所，这里被称为动车“4S店”。针对管内兰新高铁、宝兰高铁、银兰高铁沿线冬季严寒漫长、昼夜温差大、戈壁大风频发的地域气候特点，机械师们正在为动车组关键设备加装、紧固防寒三件套，全方位做好动车组防寒防冻，确保驰骋在陇原大地上的高铁列车安全平稳运行。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
-      "publishedAt": "2026-12-26T13:02:50.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755438.shtml",
+      "publishedAt": "2026-12-27T00:54:33.000Z",
       "tags": [
         "国内",
         "社会",
@@ -392,14 +392,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755364.shtml",
-      "title": "大陆学界首部台湾建筑通史著作《台湾近现代建筑史：上下卷》在厦大发布",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755436.shtml",
+      "title": "武荆宜高速通过交工验收",
       "category": "综合",
-      "summary": "中新网厦门12月26日电 (记者 李思源)26日，《台湾近现代建筑史：上下卷》新书发布会在厦门大学举办。该书为国家出版基金项目、国家自然科学基金项目成果，是大陆学界首部台湾建筑通史著作，填补了中国近现代建筑史研究中台湾板块的空白。",
+      "summary": "中新网武汉12月27日电 (王欣宇 李晓倩 周鑫)由湖北交投集团投资建设、中交一公局集团承建的武荆宜高速26日通过交工验收。待通车后，湖北荆门市沙洋县城区10分钟即可上高速，至武汉车程缩短至1小时50分钟，钟祥市、沙洋县等地往来武汉新增一条快速通道。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755364.shtml",
-      "publishedAt": "2026-12-26T13:02:28.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755436.shtml",
+      "publishedAt": "2026-12-27T00:52:27.000Z",
       "tags": [
         "国内",
         "社会",
@@ -410,14 +410,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
-      "title": "众智园在北京启动 将建设国家众智人工智能产业园",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/life/2026/12-27/10755447.shtml",
+      "title": "暖身不“玩火” 冬季取暖这些坑一定要避开",
       "category": "综合",
-      "summary": "中新网北京12月26日电 (记者 陈杭)记者26日从北京市海淀区获悉，位于该区的众智园正式启动，向着建设国家众智人工智能产业园的目标迈出坚实一步。",
+      "summary": "一条电热毯用了近十年，一台新电暖器开机 20 分钟就冒烟……冬季气温走低，空调、电暖器、电热毯、煤炉炭火一起“上岗”，用火、用电、用气进入一年中的高峰。近期，多地也接连发生因取暖设备使用不当而引发的火灾。冬季防火到底有哪些误区，怎样取暖才安全？",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
-      "publishedAt": "2026-12-26T13:01:46.000Z",
+      "url": "https://www.chinanews.com.cn/life/2026/12-27/10755447.shtml",
+      "publishedAt": "2026-12-27T00:51:55.000Z",
       "tags": [
         "国内",
         "社会",
@@ -428,14 +428,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-26/10755375.shtml",
-      "title": "藏医药文化论坛在青海举行 数智赋能古籍文献活化利用",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755437.shtml",
+      "title": "吉林推出四条冬季入境游线路 助力“冷资源”变“热经济”",
       "category": "综合",
-      "summary": "中新网西宁12月26日电 (记者 潘雨洁)“藏医药古籍文献现存5000余种，长期以来保存分散、检索不便，文献知识间的关联难以有效呈现。对此，我们精选1100种藏医药经典古籍文献，搭建专题知识库，推动藏医药古籍从‘保存对象’走向‘可利用的知识资源’。”26日，青海省藏医药研究院院长卡着杰表示。",
+      "summary": "中新网长春12月27日电 (记者 吕盛楠)“温暖相约，冬季到吉林来玩雪”2026旅行商吉林行活动26日在长春举办。活动正式发布四条冬季入境游主题线路，推动吉林省得天独厚的“冷资源”持续转化为撬动高质量发展的“热经济”。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-26/10755375.shtml",
-      "publishedAt": "2026-12-26T13:01:28.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755437.shtml",
+      "publishedAt": "2026-12-27T00:51:27.000Z",
       "tags": [
         "国内",
         "社会",
@@ -446,14 +446,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755397.shtml",
-      "title": "停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755445.shtml",
+      "title": "博主万字帖文造谣上市公司 “AI生成”能否成免责理由",
       "category": "综合",
-      "summary": "央视网消息：12月26日和27日两天寒潮天气继续向东向南铺展。中央气象台26日晨继续发布寒潮蓝色预警：预计，当前至27日08时，我国东部部分地区气温将下降6—8℃，福建东部、广东东北部等地部分地区降温8—10℃，局地降温可达12℃以上。12月27日早晨，最低气温0℃线将南压至云南东部、贵州南部至华南北部一带。受寒潮影响，中东部地区及东部、南部海域风力较大，中",
+      "summary": "随着人工智能生成技术飞速发展，越来越多人采用AI工具来辅助内容创作。如果用户在传播AI生成内容过程中构成侵权，能否以“AI生成”主张免责？生成式AI使用者负有怎样的注意义务？来看广州互联网法院近期发布的一起涉AI生成内容的网络侵权责任纠纷案。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755397.shtml",
-      "publishedAt": "2026-12-26T13:01:18.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755445.shtml",
+      "publishedAt": "2026-12-27T00:50:23.000Z",
       "tags": [
         "国内",
         "社会",
@@ -464,14 +464,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-26/10755378.shtml",
-      "title": "江西南昌举行智能经济展示体验活动 前沿科技可感可触",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755441.shtml",
+      "title": "从“搬得动”到“运得精” 我国快递年业务量首次突破2000亿件",
       "category": "综合",
-      "summary": "12月26日，江西南昌，观众在观看两名人形机器人弹奏钢琴。当日，2026南昌智能经济展示体验活动在南昌绿地国际博览中心举行。活动设五大主题展区，近150家企业参展，集中展示各类智能设备，让前沿科技“看得见、摸得着”。中新社记者 刘占昆 摄 12月26日，江西南昌，一名正在行走的人形机器人吸引参观民众观看。当日，2026南昌智能经济展示体验活动在南昌绿地国际博",
+      "summary": "今年，我国快递年业务量首次突破2000亿件，这第2000亿件快件是一台从浙江杭州发往内蒙古乌兰察布的算力服务器。近日，记者前往杭州和乌兰察布，实地探访一件快递如何跨越近1700公里，一次签收如何连接起东部制造与西部算力。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755378.shtml",
-      "publishedAt": "2026-12-26T13:00:42.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755441.shtml",
+      "publishedAt": "2026-12-27T00:48:29.000Z",
       "tags": [
         "国内",
         "社会",
@@ -482,14 +482,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755377.shtml",
-      "title": "中亚媒体走进新疆额敏天鹅湖 感受生态保护成效",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-27/10755439.shtml",
+      "title": "事关你的收入！个税专项附加扣除信息31日前务必确认",
       "category": "综合",
-      "summary": "中新网新疆额敏12月26日电 (袁鹏冲)“冰雪新疆·山水相连”中亚媒体新疆行参访团25日来到额敏县天鹅湖，观看越冬天鹅，了解当地湿地保护和候鸟守护情况。",
+      "summary": "2027年度个人所得税专项附加扣除信息确认",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755377.shtml",
-      "publishedAt": "2026-12-26T12:58:58.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755439.shtml",
+      "publishedAt": "2026-12-27T00:47:29.000Z",
       "tags": [
         "国内",
         "社会",
@@ -500,14 +500,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755395.shtml",
-      "title": "新华视点·2026年度盘点｜以词巡“游”：2026文旅热点回眸",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-27/10755435.shtml",
+      "title": "12月27日新闻早报",
       "category": "综合",
-      "summary": "2026年，“旅游强国”首次写入国家五年规划，人们旅行的打开方式也更为多元。",
+      "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755395.shtml",
-      "publishedAt": "2026-12-26T12:58:22.000Z",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-27/10755435.shtml",
+      "publishedAt": "2026-12-26T22:43:19.000Z",
       "tags": [
         "国内",
         "社会",
@@ -518,14 +518,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755385.shtml",
-      "title": "四川泸县发生4.5级地震 暂无人员伤亡",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+      "title": "以军称打死黎真主党武装总参谋长",
       "category": "综合",
-      "summary": "中新社成都12月26日电 (记者 王鹏 刘忠俊)四川省泸州市泸县26日16时58分发生4.5级地震。记者从泸州市应急管理局获悉，此次地震暂无人员伤亡。",
+      "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755385.shtml",
-      "publishedAt": "2026-12-26T12:57:54.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+      "publishedAt": "2026-12-26T22:36:47.000Z",
       "tags": [
         "国内",
         "社会",
@@ -536,14 +536,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-26/10755376.shtml",
-      "title": "2026年中国人形机器人出货量占全球九成以上",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+      "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
       "category": "综合",
-      "summary": "12月26日，江西南昌，一名人形机器人在2026南昌智能经济展示体验活动现场的角落“休息”充电。中新社记者 刘占昆 摄 12月26日，江西南昌，人形机器人乐队在2026南昌智能经济展示体验活动上表演音乐演奏。中新社记者 刘占昆 摄",
+      "summary": "增加107种新药，新版医保药品目录2027年1月1日起落地执行",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755376.shtml",
-      "publishedAt": "2026-12-26T12:56:52.000Z",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+      "publishedAt": "2026-12-26T22:22:26.000Z",
       "tags": [
         "国内",
         "社会",
@@ -554,14 +554,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755383.shtml",
-      "title": "马秀兰当选银川市人民政府市长",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-27/10755432.shtml",
+      "title": "二〇二六 当AI成为“文化合伙人”",
       "category": "综合",
-      "summary": "中新网银川12月26日电 (记者 李佩珊)宁夏银川市第十七届人民代表大会第一次会议12月26日选举马秀兰为银川市人民政府市长。",
+      "summary": "2026年，AI不再只是技术名词。AI走进非遗博览会、博物馆、电影院……让“原本很难讲述的故事”顺利登上荧屏，也让普通人把心事唱成一支MV；它陪人深夜聊天，走进校园，也把版权与人格权益的新课题推到台前。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755383.shtml",
-      "publishedAt": "2026-12-26T12:55:34.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755432.shtml",
+      "publishedAt": "2026-12-26T22:14:23.000Z",
       "tags": [
         "国内",
         "社会",
